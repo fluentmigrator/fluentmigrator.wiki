@@ -26,4 +26,4 @@ When you are migrating TO version 1 (if the database is empty for instance), the
 
 When you are migrating to a version BEFORE version 1 (for instance version 0), then the migration code in the Down() method will be called deleting the "Users" table from the database.
 
-Diving further into FM, we look at [[Expressions]] to make more useful migrations.
+Diving further into FM, we look at the [[Fluent Interface]] to make more useful migrations.
