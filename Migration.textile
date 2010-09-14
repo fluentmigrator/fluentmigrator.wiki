@@ -19,3 +19,11 @@ public class CreateUserTable : Migration
 }
 </code>
 </pre>
+
+When you are migrating TO version 1 (if the database is empty for instance), then the migration code in the Up() method will be called creating a table called "Users" in the database.
+
+When you are migrating to a version BEFORE version 1 (for instance version 0), then the migration code in the Down() method will be called deleting the "Users" table from the database.
+
+Since you define both a TO and FROM for each migration, it's possible to move forward and backwards in migrations at any point in time. The only caveat is that migrating down is destructive as tables and/or rows are being deleted in the process. Be sure to have a backup first if you want to keep the data.
+
+To continue on, please read about Expressions to make more useful migrations.
