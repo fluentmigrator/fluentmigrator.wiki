@@ -1,4 +1,6 @@
-FluentMigrator
+h2. About
+
+FluentMigrator is a migration framework for .NET written in C#. The basic idea 
 
 h2. Current Deployables and Source
 
