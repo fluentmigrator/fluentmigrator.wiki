@@ -6,11 +6,19 @@ h3. [[Create Expression]]
 
 Allows you to create a table, column, index, foreign key and schema.
 
-
+<pre>
+<code>Create.Table("Users")
+    .WithIdColumn()
+    .WithColumn("Name").AsString().NotNullable();
+</code></pre>
 
 h3. [[Delete Expression]]
 
 Allows you to delete a table, column, foreign key and schema.
+
+<pre>
+<code>Delete.Table("Users");
+</code></pre>
 
 h3. [[Execute Expression]]
 
