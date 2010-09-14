@@ -11,5 +11,3 @@ In addition to forward migration support, FluentMigrator also supports different
 h2. Getting Started
 
 To read through a full getting started guide, follow the links at the bottom of each page and start with [[Migration]]
-
-Next, you can obtain the latest stable binaries and sources from the page. For the edge versions of FluentM
