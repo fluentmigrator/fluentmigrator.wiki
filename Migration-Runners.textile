@@ -2,6 +2,8 @@ There are multiple different ways to execute migrations using the runners. The s
 
 h2. Command Line Runner
 
+For a full listing of options simply run migrate.exe from the command line by itself.
+
 <pre>
 <code>
 Migrate.exe /connection "Data Source=db\db.sqlite;Version=3;" /db sqlite /target your.migrations.dll
