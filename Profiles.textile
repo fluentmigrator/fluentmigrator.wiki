@@ -2,9 +2,7 @@ Profiles are used to selectively apply migrations depending on a command line op
 
 Normally, these are useful to always put test/sample seed data in when dropping/refreshing development and testing environments. In production you would rarely want to continually insert the same data more than once.
 
-<pre>
-<code>
-[Profile("Development")]
+<pre><code>[Profile("Development")]
 public class CreateDevSeedData : Migration
 {
     public override void Up()
@@ -19,6 +17,4 @@ public class CreateDevSeedData : Migration
     public override void Down()
     {
     }
-}
-</code>
-</pre>
+}</code></pre>
