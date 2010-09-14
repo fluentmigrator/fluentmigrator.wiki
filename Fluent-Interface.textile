@@ -17,4 +17,4 @@ Allows you to insert a row into a table using an anonymous type for the rows con
 [[Rename Expression]]
 Allows you to rename a column or table.
 
-[[Executing Migrations]] explains how to run your migrations to apply changes to your database
+[[Migration Runners]] explains how to run your migrations to apply changes to your database
