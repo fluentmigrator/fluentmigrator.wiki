@@ -6,16 +6,16 @@ h3. [[Create Expression]]
 Allows you to create a table, column, index, foreign key and schema.
 
 
-[[Delete Expression]]
+h3. [[Delete Expression]]
 Allows you to delete a table, column, foreign key and schema.
 
-[[Execute Expression]]
+h3. [[Execute Expression]]
 Allows you to execute a block of sql, or a script by name (ie. myscript.sql)
 
-[[Insert Expression]]
+h3. [[Insert Expression]]
 Allows you to insert a row into a table using an anonymous type for the rows contents
 
-[[Rename Expression]]
+h3. [[Rename Expression]]
 Allows you to rename a column or table.
 
 [[Profiles]] are migrations that if specified, will always run regardless of what other migrations run.
