@@ -2,7 +2,7 @@ The FM fluent api allows you to create tables, columns, indexes and (nearly) eve
 
 Behind the scenes, the fluent api populates a semantic model that FM uses to analyze and apply migrations in batch. The fluent api that is available in your Migration class starts with five main root expressions as follows:
 
-h3. [[Create Expression]]
+h3. Create Expression
 
 Allows you to create a table, column, index, foreign key and schema.
 
@@ -12,7 +12,7 @@ Allows you to create a table, column, index, foreign key and schema.
     .WithColumn("Name").AsString().NotNullable();
 </code></pre>
 
-h3. [[Delete Expression]]
+h3. Delete Expression
 
 Allows you to delete a table, column, foreign key and schema.
 
@@ -20,15 +20,15 @@ Allows you to delete a table, column, foreign key and schema.
 <code>Delete.Table("Users");
 </code></pre>
 
-h3. [[Execute Expression]]
+h3. Execute Expression
 
 Allows you to execute a block of sql, or a script by name (ie. myscript.sql)
 
-h3. [[Insert Expression]]
+h3. Insert Expression
 
 Allows you to insert a row into a table using an anonymous type for the rows contents
 
-h3. [[Rename Expression]]
+h3. Rename Expression
 
 Allows you to rename a column or table.
 
