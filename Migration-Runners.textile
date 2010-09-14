@@ -1,1 +1,9 @@
-test
+There are multiple different ways to execute migrations using the runners. The simplest and most straight forward is from the command line using the migrate.exe tool.
+
+h2. [[Command Line Runner]]
+
+
+h2. [[NAnt Runner]]
+
+
+h2. [[MSBuild Runner]]
