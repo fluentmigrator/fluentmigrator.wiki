@@ -2,4 +2,4 @@ FluentMigrator
 
 h2. Current Deployables and Source
 
-Build Server : [http://teamcity.codebetter.com/viewType.html?tab=buildTypeStatusDiv&buildTypeId=bt82]
+Codebetter TeamCity Build Server : [http://teamcity.codebetter.com/viewType.html?tab=buildTypeStatusDiv&buildTypeId=bt82]
