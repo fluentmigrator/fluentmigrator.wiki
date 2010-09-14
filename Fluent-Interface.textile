@@ -46,6 +46,5 @@ Allows you to rename a column or table.
 <code>Rename.Table("Users").To("UsersNew");
 </code></pre>
 
-[[Profiles]] are migrations that if specified, will always run regardless of what other migrations run.
-
+Next up, [[Profiles]] are migrations that if specified, will always run regardless of what other migrations run.
 [[Migration Runners]] explains how to run your migrations to apply changes to your database
