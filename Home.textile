@@ -10,6 +10,8 @@ h2. Current Deployables and Source
 
 h2. Getting Started
 
+To read through a full getting started guide, follow the links at the bottom of each page and start with [[Migration]]
+
 The easiest way to get started is to look at the "FluentMigrator Example":http://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.Example/ which is located in the source root.
 
 Next, you can obtain the latest stable binaries and sources from the "Downloads":http://github.com/schambers/fluentmigrator/downloads page. For the edge versions of FluentMigrator, you can download the "CodeBetter build server":http://teamcity.codebetter.com/viewType.html?tab=buildTypeStatusDiv&buildTypeId=bt82 which are the most recent build of the project.
