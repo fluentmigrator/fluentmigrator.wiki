@@ -1,0 +1,7 @@
+
+The example project is a class library that contains the migrations, and a rakefile to wrap the Migrator.Console.exe calls. 
+You will need ruby, rubygems and the rake gem installed. Instructions to do this can be found "here":http://rubyonrails.org/download
+
+Run <pre><code>rake compile</code></pre> from the command line in the projects root directory. This will 
+compile the application and copy the required files over to the example project 
+src/FluentMigrator.Example/tools/FluentMigrator. cd into the example project and compile it:
