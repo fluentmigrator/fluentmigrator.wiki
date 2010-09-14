@@ -17,4 +17,6 @@ Allows you to insert a row into a table using an anonymous type for the rows con
 [[Rename Expression]]
 Allows you to rename a column or table.
 
+[[Profiles]] are migrations that if specified, will always run regardless of what other migrations run.
+
 [[Migration Runners]] explains how to run your migrations to apply changes to your database
