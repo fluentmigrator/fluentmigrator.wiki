@@ -18,3 +18,5 @@ public class CreateDevSeedData : Migration
     {
     }
 }</code></pre>
+
+Now that you have migrations and profiles defined, you can use [[Migration Runners]]  to apply changes to your database.
