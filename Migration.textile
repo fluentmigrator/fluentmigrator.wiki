@@ -26,4 +26,41 @@ When you are migrating TO version 1 (if the database is empty for instance), the
 
 When you are migrating to a version BEFORE version 1 (for instance version 0), then the migration code in the Down() method will be called deleting the "Users" table from the database.
 
+Here's another sample migration that goes a little more in depth
+
+<pre>
+<code>[Migration(1)]
+public class TestCreateAndDropTableMigration: Migration
+{
+	public override void Up()
+	{
+		Create.Table("TestTable")
+			.WithColumn("Id").AsInt32().NotNullable().PrimaryKey().Identity()
+			.WithColumn("Name").AsString(255).NotNullable().WithDefaultValue("Anonymous");
+
+		Create.Table("TestTable2")
+			.WithColumn("Id").AsInt32().NotNullable().PrimaryKey().Identity()
+			.WithColumn("Name").AsString(255).Nullable()
+			.WithColumn("TestTableId").AsInt32().NotNullable();
+
+		Create.Index("ix_Name").OnTable("TestTable2").OnColumn("Name").Ascending()
+			.WithOptions().NonClustered();
+
+		Create.Column("Name2").OnTable("TestTable2").AsBoolean().Nullable();
+
+		Create.ForeignKey("fk_TestTable2_TestTableId_TestTable_Id")
+			.FromTable("TestTable2").ForeignColumn("TestTableId")
+			.ToTable("TestTable").PrimaryColumn("Id");
+
+		Insert.IntoTable("TestTable").Row(new { Name = "Test" });
+	}
+
+	public override void Down()
+	{
+		Delete.Table("TestTable2");
+		Delete.Table("TestTable");
+	}
+}</code></pre>
+
+
 Diving further into FM, we look at the [[Fluent Interface]] to make more useful migrations.
