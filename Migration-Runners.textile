@@ -6,7 +6,7 @@ h2. Command Line Runner
 <code>
 Migrate.exe /connection "Data Source=db\db.sqlite;Version=3;" /db sqlite /target your.migrations.dll
 </code>
-</ore>
+</pre>
 
 h2. NAnt Runner
 
