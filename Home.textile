@@ -1,3 +1,5 @@
 FluentMigrator
 
 Current Deployables and Source
+
+[[http://teamcity.codebetter.com/repository/download/bt82/.lastFinished/fluentmigrator-0.9-release-net-3.5.zip Release Package]]
