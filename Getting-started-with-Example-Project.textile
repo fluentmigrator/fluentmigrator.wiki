@@ -1,3 +1,5 @@
+*This page is out of date. The FluentMigrator.Example project no longer includes the discussed rake file.*
+
 The example project is a class library that contains the migrations, and a rakefile to wrap the Migrator.Console.exe calls. 
 You will need ruby, rubygems and the rake gem installed. Instructions to do this can be found "here":http://rubyonrails.org/download
 
