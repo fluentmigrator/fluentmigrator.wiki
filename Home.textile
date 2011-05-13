@@ -8,6 +8,7 @@ In addition to forward migration support, FluentMigrator also supports different
 * "FluentMigrator Example":http://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.Example/
 * "Stable Packages":http://github.com/schambers/fluentmigrator/downloads
 * "Codebetter TeamCity Build Server":http://teamcity.codebetter.com/viewType.html?tab=buildTypeStatusDiv&buildTypeId=bt82
+* [[Community Articles]]
 
 h2. Getting Started
 
