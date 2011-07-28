@@ -1,4 +1,4 @@
-Currently Support databases:
+Currently supported databases:
 
 * MySql
 * Oracle 11g
