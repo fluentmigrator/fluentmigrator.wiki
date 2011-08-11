@@ -25,7 +25,7 @@ h3. connectionStringName= | connectionName= | C= (required or @connectionString@
 
 The name of the connection string named in config file. Use @--connectionStringConfigPath@ to specify where the app.config or machine.config lives (you may be using a different CLR version). Lookup order:
 
-# @--connectionStringconfigPath@ parameter specified path
+# @--connectionStringConfigPath@ parameter specified path
 # Currently used migration assembly's app.config
 # Default machine.config 
 
