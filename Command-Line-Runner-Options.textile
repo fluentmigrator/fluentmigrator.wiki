@@ -23,11 +23,15 @@ The connection string to the server and database you want to execute your migrat
 
 h3. connectionStringName= | connectionName= | C= (required or @connectionString@)
 
-The name of the connection string named in machine config. Use @--connectionStringConfigPath@ to specify where the machine.config lives if not the default (you may be using a different CLR version)
+The name of the connection string named in config file. Use @--connectionStringConfigPath@ to specify where the app.config or machine.config lives (you may be using a different CLR version). Lookup order:
+
+# @--connectionStringconfigPath@ parameter specified path
+# Currently used migration assembly's app.config
+# Default machine.config 
 
 h3. connectionStringConfigPath= | configPath=
 
-The path of the machine.config where the connection string named by is found. If not specified, it defaults to the machine.config used by the currently running CLR version
+The path of the config file where the connection string named by is found. If not specified, it defaults to lookup order specified @--connectionStringName@ parameter documentation
 
 h3. task= | t= (optional)
 
