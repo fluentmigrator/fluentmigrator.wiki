@@ -17,13 +17,13 @@ h3. assembly= | a= | target= (required)
 
 The assembly containing the migrations you want to execute.
 
-h3. connectionString= | connection= | conn= | c= (required or `connectionStringName`)
+h3. connectionString= | connection= | conn= | c= (required or @connectionStringName@)
 
 The connection string to the server and database you want to execute your migrations against.
 
-h3. connectionStringName= | connectionName= | C= (required or `connectionString`)
+h3. connectionStringName= | connectionName= | C= (required or @connectionString@)
 
-The name of the connection string named in machine config. Use `--connectionStringConfigPath` to specify where the machine.config lives if not the default (you may be using a different CLR version)
+The name of the connection string named in machine config. Use @--connectionStringConfigPath@ to specify where the machine.config lives if not the default (you may be using a different CLR version)
 
 h3. connectionStringConfigPath= | configPath=
 
