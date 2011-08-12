@@ -13,3 +13,12 @@ In addition to forward migration support, FluentMigrator also supports different
 h2. Getting Started
 
 To read through a full getting started guide, follow the links at the bottom of each page and start with [[Migration]]
+
+1. [[Migration]] - introduction to key concepts of using FluentMigrator
+2. [[Fluent-Interface]] - overview of how to work with the Fluent Interface DSL (Domain Specific Language) of the project
+3. [[Profiles]] - explains the usage how to handle multiple environments (Development, Staging etc) with Profiles
+4. [[Migration-Runners]] - details on executing Migrations using the command line, NAnt, and MSBuild runners
+
+h2. Appendix
+
+[[Command-Line-Runner-Options]] - reference for the arguments of the command line runner
