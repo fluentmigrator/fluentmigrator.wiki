@@ -19,19 +19,17 @@ The assembly containing the migrations you want to execute.
 
 h3. connectionString= | connection= | conn= | c= (required or @connectionStringName@)
 
-The connection string to the server and database you want to execute your migrations against.
+The connection string to the server and database you want to execute your migrations against. This can be a full connection string or the name of the connection string stored in a config file.
 
-h3. connectionStringName= | connectionName= | C= (required or @connectionString@)
+When specifying a named connection string, FluentMigrator searchs for it in this order:
 
-The name of the connection string named in config file. Use @--connectionStringConfigPath@ to specify where the app.config or machine.config lives (you may be using a different CLR version). Lookup order:
-
-# @--connectionStringConfigPath@ parameter specified path
-# Currently used migration assembly's app.config
-# Default machine.config 
+1. The specified config file via @--connectionStringConfigPath@ parameter
+2. Target assembly's config file
+3. Machine.config config file
 
 h3. connectionStringConfigPath= | configPath=
 
-The path of the config file where the connection string named by is found. If not specified, it defaults to lookup order specified @--connectionStringName@ parameter documentation
+The path of the config file where the connection string named by is found. If not specified, it defaults to lookup order specified @--connectionString@ parameter documentation
 
 h3. task= | t= (optional)
 
