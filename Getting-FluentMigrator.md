@@ -7,6 +7,7 @@ You can install it from [here](http://visualstudiogallery.msdn.microsoft.com/en-
 ## Getting Fluent Migrator
 
 Once Nuget is installed, create a new Visual Studio library project for your migrations. Then launch the **package manager console** from Visual Studio:
+
 ![Launching Package Manager Console](http://farm7.static.flickr.com/6073/6114189909_0e8629a2e9.jpg)
 
 In the package manager console, type:
