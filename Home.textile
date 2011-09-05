@@ -4,12 +4,6 @@ FluentMigrator is a database migration framework for .NET written in C#. The bas
 
 In addition to forward migration support, FluentMigrator also supports different ways to execute the migrations along with selective migrations called profiles and executing arbitrary SQL.
 
-* [[Getting started with Example Project]]
-* "FluentMigrator Example":http://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.Example/
-* "Stable Packages":http://github.com/schambers/fluentmigrator/downloads
-* "Codebetter TeamCity Build Server":http://teamcity.codebetter.com/viewType.html?tab=buildTypeStatusDiv&buildTypeId=bt82
-* [[Community Articles]]
-
 h2. Getting Started
 
 To read through a full getting started guide, follow the links at the bottom of each page and start with [[Migration]]
@@ -23,3 +17,10 @@ To read through a full getting started guide, follow the links at the bottom of 
 h2. Appendix
 
 [[Command-Line-Runner-Options]] - reference for the arguments of the command line runner
+
+h2. Project Links
+
+* "FluentMigrator Example":http://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.Example/
+* "Stable Packages":http://github.com/schambers/fluentmigrator/downloads
+* "Codebetter TeamCity Build Server":http://teamcity.codebetter.com/viewType.html?tab=buildTypeStatusDiv&buildTypeId=bt82
+* [[Community Articles]]
