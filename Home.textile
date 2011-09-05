@@ -6,13 +6,14 @@ In addition to forward migration support, FluentMigrator also supports different
 
 h2. Getting Started
 
-To read through a full getting started guide, follow the links at the bottom of each page and start with [[Migration]]
+To read through a full getting started guide, follow the links at the bottom of each page and start with [[Getting-FluentMigrator]]
 
-1. [[Migration]] - introduction to key concepts of using FluentMigrator
-2. [[Fluent-Interface]] - overview of how to work with the Fluent Interface DSL (Domain Specific Language) of the project
-3. [[Profiles]] - explains the usage how to handle multiple environments (Development, Staging etc) with Profiles
-4. [[Dealing-with-Multiple-Database-Types]] - explains how to deal with multiple databases in the same migration
-5. [[Migration-Runners]] - details on executing Migrations using the command line, NAnt, and MSBuild runners
+1. [[Getting-FluentMigrator]] - how to get FluentMigrator 
+2. [[Migration]] - introduction to key concepts of using FluentMigrator
+3. [[Fluent-Interface]] - overview of how to work with the Fluent Interface DSL (Domain Specific Language) of the project
+4. [[Profiles]] - explains the usage how to handle multiple environments (Development, Staging etc) with Profiles
+5. [[Dealing-with-Multiple-Database-Types]] - explains how to deal with multiple databases in the same migration
+6. [[Migration-Runners]] - details on executing Migrations using the command line, NAnt, and MSBuild runners
 
 h2. Appendix
 
