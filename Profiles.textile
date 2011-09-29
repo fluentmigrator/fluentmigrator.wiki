@@ -16,7 +16,7 @@ public class CreateDevSeedData : Migration
 
     public override void Down()
     {
-        Execute.Sql ("DELETE FROM `User` WHERE Username = 'devuser1'");
+        //empty, not using
     }
 }</code></pre>
 
