@@ -155,7 +155,7 @@ Requires "Albacore":https://github.com/derickbailey/Albacore
         Rake.application.invoke_task("db:migrator[\"migrate:down\"]")
       end
 
-      desc "Rollback the database one iteration"
+      desc "Redo the last migration"
         task :redo => ["db:rollback", "db:migrate"] do |task|
         puts "Redo complete"
       end
