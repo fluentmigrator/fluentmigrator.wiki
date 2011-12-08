@@ -15,6 +15,11 @@ To read through a full getting started guide, follow the links at the bottom of 
 5. [[Dealing-with-Multiple-Database-Types]] - explains how to deal with multiple databases in the same migration
 6. [[Migration-Runners]] - details on executing Migrations using the command line, NAnt, and MSBuild runners
 
+h2. Contributing
+
+* [[Code Formatting]]
+* [[Line endings in Git]]
+
 h2. Appendix
 
 [[Command-Line-Runner-Options]] - reference for the arguments of the command line runner
