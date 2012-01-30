@@ -12,16 +12,16 @@ Migrate.exe /conn "Data Source=db\db.sqlite;Version=3;" /provider sqlite /assemb
 h3. provider= | dbtype= | db= (required)
 
 The kind of database you are migrating against. Available choices are: 
-# sqlserver2000 
-# sqlserver2005
-# sqlserver2008
-# sqlserverce
-# sqlserver
-# mysql
-# postgres
-# oracle
-# sqlite
-# jet
+* sqlserver2000 
+* sqlserver2005
+* sqlserver2008
+* sqlserverce
+* sqlserver
+* mysql
+* postgres
+* oracle
+* sqlite
+* jet
 
 h3. assembly= | a= | target= (required)
 
