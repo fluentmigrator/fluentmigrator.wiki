@@ -8,9 +8,13 @@ Allows you to create a table, column, index, foreign key and schema.
 
 <pre>
 <code>Create.Table("Users")
-    .WithIdColumn()
+    .WithIdColumn() // WithIdColumn is an extension, see below link.
     .WithColumn("Name").AsString().NotNullable();
 </code></pre>
+
+Example extensions can be found in the "example MigrationExtensions.cs.":https://github.com/schambers/fluentmigrator/blob/master/src/FluentMigrator.Example/FluentMigrator.Example/Migrations/MigrationExtensions.cs
+
+Otherwise, use .WithColumn("Id").AsInt32().NotNullable().PrimaryKey().Identity();
 
 h3. Delete Expression
 
