@@ -34,7 +34,15 @@ Allows you to execute a block of sql, or a script by name (ie. myscript.sql)
 Execute.Sql("DELETE TABLE Users");
 </code></pre>
 
-h3. Insert/Delete Data Expression
+h3. Rename Expression
+
+Allows you to rename a column or table.
+
+<pre>
+<code>Rename.Table("Users").To("UsersNew");
+</code></pre>
+
+h3. Data Expressions
 
 Allows you to insert a row into a table using an anonymous type for the rows contents
 
@@ -47,12 +55,9 @@ Allows you to insert a row into a table using an anonymous type for the rows con
 Delete.FromTable("Users").Row(new { FirstName = "John" }); // delete all rows with FirstName==John
 </code></pre>
 
-h3. Rename Expression
-
-Allows you to rename a column or table.
-
 <pre>
-<code>Rename.Table("Users").To("UsersNew");
+<code>Update.Table("Users").Set(new { Name = "John" }).Where(new { Name = "Johnanna" });
 </code></pre>
+
 
 Next up, [[Profiles]] are migrations that if specified, will always run regardless of what other migrations run.
