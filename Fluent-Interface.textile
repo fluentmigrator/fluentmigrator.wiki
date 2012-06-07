@@ -34,12 +34,17 @@ Allows you to execute a block of sql, or a script by name (ie. myscript.sql)
 Execute.Sql("DELETE TABLE Users");
 </code></pre>
 
-h3. Insert Expression
+h3. Insert/Delete Data Expression
 
 Allows you to insert a row into a table using an anonymous type for the rows contents
 
 <pre>
 <code>Insert.IntoTable("Users").Row(new { FirstName = "John", LastName = "Smith" });
+</code></pre>
+
+<pre>
+<code>Delete.FromTable("Users").AllRows(); // delete all rows
+Delete.FromTable("Users").Row(new { FirstName = "John" }); // delete all rows with FirstName==John
 </code></pre>
 
 h3. Rename Expression
