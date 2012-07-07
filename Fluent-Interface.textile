@@ -119,7 +119,7 @@ Allows for conditional expressions depending on database type. The current datab
 * Jet
 * Sqlite
 
-Multiple database types (as specified above) can be passed into the IfDatabase Expression.
+Multiple database types (as specified above) can be passed into the IfDatabase Expression (See [[Dealing-with-Multiple-Database-Types]] for more details).
 
 <pre>
 <code>IfDatabase("SqlServer", "Postgres")
