@@ -47,11 +47,11 @@ Allows you to delete a table, column, foreign key and schema.
 
 h3. Execute Expression
 
-Allows you to execute a block of sql, or a script by name (ie. myscript.sql)
+Allows you to execute a block of sql, or a script by name (ie. myscript.sql) or an embedded sql script. To embed an sql script, add the file to your migration project and change the Build Action property to Embedded Resource.
 
 <pre>
 <code>Execute.Script("myscript.sql");
-
+Execute.EmbeddedScript("UpdateLegacySP.sql");
 Execute.Sql("DELETE TABLE Users");
 </code></pre>
 
