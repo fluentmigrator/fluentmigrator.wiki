@@ -80,6 +80,28 @@ Delete.FromTable("Users").Row(new { FirstName = "John" }); // delete all rows wi
 <code>Update.Table("Users").Set(new { Name = "John" }).Where(new { Name = "Johnanna" });
 </code></pre>
 
+h4. AllRows Attribute
+
+A common task is to add a non-nullable column without a default value. There are three steps:
+
+1. Add new nullable column.
+<pre><code>Alter.Table("Bar")
+    .AddColumn("SomeDate")
+    .AsDateTime()
+    .Nullable();
+</code></pre>
+2. Update all rows to an initial value using the AllRows attribute (not in the Nuget version yet).
+<pre><code>Update.Table("Bar")
+    .Set(new { SomeDate = DateTime.Today })
+    .AllRows();
+</code></pre>
+3. Change the column to be non-nullable.
+<pre><code>Alter.Table("Bar")
+    .AlterColumn("SomeDate")
+    .AsDateTime()
+    .NotNullable();
+</code></pre>
+
 h3. IfDatabase Expression
 
 Allows for conditional expressions depending on database type. The current database types supported are: 
