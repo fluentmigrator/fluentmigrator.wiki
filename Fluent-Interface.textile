@@ -59,5 +59,31 @@ Delete.FromTable("Users").Row(new { FirstName = "John" }); // delete all rows wi
 <code>Update.Table("Users").Set(new { Name = "John" }).Where(new { Name = "Johnanna" });
 </code></pre>
 
+h3. IfDatabase Expression
+
+Allows for conditional expressions depending on database type. The current database types supported are: 
+* SqlServer (this includes Sql Server 2005 and Sql Server 2008)
+* SqlServer2000
+* SqlServerCe
+* Postgres
+* MySql
+* Oracle
+* Jet
+* Sqlite
+
+Multiple database types (as specified above) can be passed into the IfDatabase Expression.
+
+<pre>
+<code>IfDatabase("SqlServer", "Postgres")
+    .Create.Table("Users")
+    .WithIdColumn()
+    .WithColumn("Name").AsString().NotNullable();
+
+IfDatabase("Sqlite")
+    .Create.Table("Users")
+    .WithColumn("Id").AsInt16().PrimaryKey()
+    .WithColumn("Name").AsString().NotNullable();
+</code></pre>
+
 
 Next up, [[Profiles]] are migrations that if specified, will always run regardless of what other migrations run.
