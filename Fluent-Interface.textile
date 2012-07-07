@@ -16,6 +16,27 @@ Example extensions can be found in the "example MigrationExtensions.cs.":https:/
 
 Otherwise, you can replace WithIdColumn with <pre><code>.WithColumn("Id").AsInt32().NotNullable().PrimaryKey().Identity()</code></pre>.
 
+h3. Alter Expression
+
+Allows you to alter existing tables and columns.
+
+<pre><code>Alter.Table("Bar")
+    .AddColumn("SomeDate")
+    .AsDateTime()
+    .Nullable();</code>
+</pre>
+<pre><code>Alter.Table("Bar")
+    .AlterColumn("SomeDate")
+    .AsDateTime()
+    .NotNullable();</code>
+</pre>
+
+<pre><code>Alter.Column("SomeDate")
+    .OnTable("Bar")
+    .AsDateTime()
+    .NotNullable();</code>
+</pre>
+
 h3. Delete Expression
 
 Allows you to delete a table, column, foreign key and schema.
