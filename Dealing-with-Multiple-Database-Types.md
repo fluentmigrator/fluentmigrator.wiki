@@ -19,7 +19,7 @@ Suppose you have a migration that executes a script file to create a view:
         }
     }
 
-However the project needs to **create some views in an SqlServer database and others in an Oracle database**, but you want both tasks to be part of the same migration, **sharing the same migration number** in both databases. You handle this by creating scripts for each database and specifying wich one needs to be executed:
+However the project needs to **create some views in an SqlServer database and others in an Oracle database**, but you want both tasks to be part of the same migration, **sharing the same migration number** in both databases. You handle this by creating scripts for each database and specifying which one needs to be executed:
 
     public class CreateViewsMigration : Migration
     {
@@ -36,3 +36,12 @@ However the project needs to **create some views in an SqlServer database and ot
          }
     }
 
+The current database types supported are: 
+* SqlServer (this includes Sql Server 2005 and Sql Server 2008)
+* SqlServer2000
+* SqlServerCe
+* Postgres
+* MySql
+* Oracle
+* Jet
+* Sqlite
