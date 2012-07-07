@@ -4,7 +4,7 @@ However, there are times when only some migrations in a project need to be execu
 
 ## Using IfDatabaseType
 
-Supose you have a migration that executes a script file to create a view:
+Suppose you have a migration that executes a script file to create a view:
 
     public class CreateViewsMigration : Migration
     {
