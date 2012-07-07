@@ -14,7 +14,7 @@ Allows you to create a table, column, index, foreign key and schema.
 
 Example extensions can be found in the "example MigrationExtensions.cs.":https://github.com/schambers/fluentmigrator/blob/master/src/FluentMigrator.Example/FluentMigrator.Example/Migrations/MigrationExtensions.cs
 
-Otherwise, you can replace WithIdColumn with <pre><code>.WithColumn("Id").AsInt32().NotNullable().PrimaryKey().Identity()</code></pre>.
+Otherwise, you can replace WithIdColumn with <pre><code>.WithColumn("Id").AsInt32().NotNullable().PrimaryKey().Identity();</code></pre>
 
 h3. Alter Expression
 
@@ -44,6 +44,11 @@ Allows you to delete a table, column, foreign key and schema.
 <pre>
 <code>Delete.Table("Users");
 </code></pre>
+
+h4. Delete Multiple Columns
+
+Delete multiple columns from a table using the syntax in this expression:
+<pre><code>Delete.Column("AllowSubscription").Column("SubscriptionDate").FromTable("Users");</code></pre>
 
 h3. Execute Expression
 
