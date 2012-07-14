@@ -10,7 +10,18 @@ In the template are a couple of macros that set the namespace to the current ass
 
 ## Importing A Template
 
+1. In Visual Studio click on the Resharper menu and open Templates Explorer and then open the File Templates tab.
 ![ResharperBeforeImport](http://farm8.staticflickr.com/7109/7566858078_edd024db60_d.jpg)
+
+2. Click the Import button and choose the Migration.DotSettings file.
 ![ResharperSelectFile](http://farm9.staticflickr.com/8282/7566858000_e59340482f_z_d.jpg)
+
+3. You should now see the imported Migration template under "Not in quicklist" section.
 ![ResharperNotInQuickList](http://farm8.staticflickr.com/7251/7566858144_25475348c3_d.jpg)
+
+4. Drag and drop the Migration template up to the "In quicklist" section to make it available in the quicklist.
 ![ResharperInQuickList](http://farm8.staticflickr.com/7116/7566858204_964aa9900f_d.jpg)
+
+5. Done! Now you should be able to see Migration as an option in the Alt+Insert menu for Visual Studio's Solution Explorer. 
+
+Try it out and adjust the template to suit your own style.
