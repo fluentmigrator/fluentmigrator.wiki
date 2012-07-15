@@ -4,9 +4,11 @@ For Resharper users a File Template that can be accessed from the quick menu (Al
 
 ## A Starter Template
 
-A starter File Template for FluentMigrator migrations can be found in the [docs folder](https://github.com/schambers/fluentmigrator/blob/master/doc/Migration.DotSettings).
+A starter File Template (Migration.DotSettings) for FluentMigrator migrations can be found in the [docs folder](https://github.com/schambers/fluentmigrator/tree/master/doc/VisualStudioTemplates).
 
 In the template are a couple of macros that set the namespace to the current assembly's namespace, class name to the filename and the migration attribute to the current date in yyyyMMddHHmm format.
+
+The second Resharper DotSettings file (StandardAndAutoReversingMigrations.DotSettings) contains two File Templates, one for normal migration and one for [[Auto Reversing Migrations]].
 
 ## Importing A Template
 
