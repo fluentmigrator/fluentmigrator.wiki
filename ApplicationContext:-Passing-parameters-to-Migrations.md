@@ -2,9 +2,7 @@ ApplicationContext is an object passed in by the [Migration Runner][MigrationRun
 
 ## To set the ApplicationContext when running migrate.exe
 
-> Requires pull request https://github.com/schambers/fluentmigrator/pull/271
-
-Run `migrate.exe ... --context=MyArgument`.  This will set the application context to the string "MyArgument".
+Run `migrate.exe ... --context MyArgument`.  This will set the application context to the string "MyArgument".
 
 ## To set the ApplicationContext when running migration in code
 Set runner.ApplicationContext to an arbitrary C# object, such as a string: `runner.ApplicationContext = "MyArgument";`
