@@ -2,7 +2,7 @@ Scenario: multiple database once had the same schema but over the years have had
 
 Because of this the majority of migrations, contained in one assembly, can be run against all the databases but at the same time you need to be able to filter certain migrations to run against specific databases based on the country (UK, DK, etc) and environment (Staging, Production, etc) it serves.
 
-To facilitate this you can tag migrations (much like cucumber scenarios) and then filter these by passing tags into the runner (currently only implemented in the Console runner. Will be added to the MSBuild and Nant runners shortly). A migration is then run if it has:
+To facilitate this you can tag migrations (much like cucumber scenarios) and then filter these by passing tags into the runner. A migration is then run if it has:
 
 * No Tags
 * OR Has Tags that match ALL those passed into the runner.
@@ -18,3 +18,19 @@ public class DoSomeStuffToEuropeanStagingAndProdDbs() { }
 And the tags are entered into the command line like so: (Migrations with UK AND Production tags executed)
 
 <pre><code><migrate.exe command> --tags UK --tags Production</code></pre>
+
+For the Nant and Msbuild runners, there is a Tags option and tags are passed in as a comma-separated string.
+
+MSBuild:
+<pre><code><Migrate Database="sqlserver2008"
+	Connection="server=.\SQLEXPRESS;uid=testfm;pwd=test;Trusted_Connection=yes;database=FluentMigrator"
+	Target="Migrations" Tags="Dev,Prod"></code></pre>
+
+Nant:
+
+<pre><code><migrate
+	database="sqlserver2008"
+	connection="server=.\SQLEXPRESS;uid=testfm;pwd=test;Trusted_Connection=yes;database=FluentMigrator"
+	target="./Migrations/bin/Debug/Migrations.dll"
+	tags="Dev,Test"
+/></code></pre>
