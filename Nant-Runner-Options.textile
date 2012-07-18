@@ -75,7 +75,7 @@ Output generated SQL to a file. Default is no output. Use @outputFilename@ to co
 
 h3. outputfilename (optional)
 
-The name of the file to output the generated SQL to. The output option must be included for output to be saved to the file.
+The name of the file to output the generated SQL to. The output option must be included for output to be saved to the file. The file will be placed in the same directory as the nant script was executed from.
 
 h3. namespace (optional)
 
