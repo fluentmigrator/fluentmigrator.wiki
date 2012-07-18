@@ -112,7 +112,3 @@ Filters migrations to be run based on tags. See [[Filter migrations run based on
 h3. context (optional)
 
 A string argument that can be used in a migration. See [[ApplicationContext: Passing parameters to Migrations]]
-
-h3. <notextile>--help, -h, -?</notextile>
-
-Displays help menu.
