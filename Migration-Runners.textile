@@ -55,11 +55,12 @@ See [[Nant Runner Options]] for a complete list of options.
 h2. MSBuild Runner
 
 See [[MSBuild Runner Options]] for a complete list of options.
+
 <pre>
 <code>
 <?xml version="1.0"?>
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Migrate">
-	
+
    <UsingTask TaskName="FluentMigrator.MSBuild.Migrate" 
         AssemblyFile="../../build/FluentMigrator.MSBuild.dll"/>
 
