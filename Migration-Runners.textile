@@ -12,6 +12,8 @@ Migrate.exe /connection "Data Source=db\db.sqlite;Version=3;" /db sqlite /target
 
 h2. NAnt Runner
 
+See [[Nant Runner Options]] for a complete list of options.
+ 
 <pre>
 <code>
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -52,38 +54,29 @@ h2. NAnt Runner
 
 h2. MSBuild Runner
 
+See [[MSBuild Runner Options]] for a complete list of options.
 <pre>
 <code>
 <?xml version="1.0"?>
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Migrate">
-   <PropertyGroup>
-		<MigratorTasksPath>../../build</MigratorTasksPath>
-	</PropertyGroup>
 	
    <UsingTask TaskName="FluentMigrator.MSBuild.Migrate" 
         AssemblyFile="../../build/FluentMigrator.MSBuild.dll"/>
 
   <Target Name="Migrate" >
     <Message Text="Starting FluentMigrator Migration"/>
-   
-	<!-- The dll must be located where dotnet assembly loader can find it (same folder as the fluentmigrator dlls) -->
-	<Copy SourceFiles="./build/FluentMigrator.Example.dll" DestinationFolder="$(MigratorTasksPath)"/>
-	<!-- Important: Target must be your Migrations assembly name, not your dll file name.  -->
     <Migrate Database="postgres"
              Connection="Server=127.0.0.1;Port=5432;Database=FluentMigrator;User Id=test;Password=test;"
-             Target="FluentMigrator.Example">
+             Target="../../build/FluentMigrator.Example.dll">
     </Migrate>
   </Target>
   
   <Target Name="MigrateRollback" >
     <Message Text="Starting FluentMigrator Migration Rollback"/>
 
-	<!-- The dll must be located where dotnet assembly loader can find it (same folder as the fluentmigrator dlls) -->
-	<Copy SourceFiles="./build/FluentMigrator.Example.dll" DestinationFolder="$(MigratorTasksPath)"/>
-	<!-- Important: Target must be your Migrations assembly name, not your dll file name.  -->
     <Migrate Database="postgres"
              Connection="Server=127.0.0.1;Port=5432;Database=FluentMigrator;User Id=test;Password=test;"
-             Target="FluentMigrator.Example"
+             Target="../../build/FluentMigrator.Example.dll"
 			 Task="rollback">
     </Migrate>
   </Target>
@@ -91,13 +84,10 @@ h2. MSBuild Runner
   <Target Name="MigrateRollbackAll" >
     <Message Text="Starting FluentMigrator Migration Rollback All"/>
 
-	<!-- The dll must be located where dotnet assembly loader can find it (same folder as the fluentmigrator dlls) -->
-	<Copy SourceFiles="./build/FluentMigrator.Example.dll" DestinationFolder="$(MigratorTasksPath)"/>
-    <!-- Important: Target must be your Migrations assembly name, not your dll file name.  -->
-	<Migrate Database="postgres"
+    <Migrate Database="postgres"
              Connection="Server=127.0.0.1;Port=5432;Database=FluentMigrator;User Id=test;Password=test;"
-             Target="FluentMigrator.Example"
-			 Task="rollback:all">
+             Target="../../build/FluentMigrator.Example.dll"
+	     Task="rollback:all">
     </Migrate>
   </Target>
 
@@ -164,5 +154,4 @@ Requires "Albacore":https://github.com/derickbailey/Albacore
   end   
 </code>
 </pre>
-
 
