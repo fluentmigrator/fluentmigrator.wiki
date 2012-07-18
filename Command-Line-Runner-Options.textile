@@ -85,6 +85,14 @@ h3. workingdirectory= | wd= (optional)
 
 The directory to load SQL scripts specified by migrations from.
 
+h3. tags=
+
+Filters migrations to be run based on tags. See [[Filter migrations run based on Tags]]
+
+h3. context=
+
+A string argument that can be used in a migration. See [[ApplicationContext: Passing parameters to Migrations]]
+
 h3. help | h | ?
 
 Displays help menu.
