@@ -10,3 +10,4 @@ These are blog posts by users of FluentMigrator
 * http://nexussharp.wordpress.com/2011/12/09/fluentmigrator-database-migrations-done-right/
 * http://nexussharp.wordpress.com/2011/12/18/fluentmigrator-part-ii/
 * http://roundcrisis.com/2010/04/02/fluentmigrator-composite-index/
+* http://www.dllshepherd.net/2011/03/fluentmigrator-introduction.html
