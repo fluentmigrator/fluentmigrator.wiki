@@ -134,5 +134,15 @@ IfDatabase("Sqlite")
     .WithColumn("Name").AsString().NotNullable();
 </code></pre>
 
+h3. Schema.Exists Expressions
+
+You can write migrations conditional on the preexisting schema, which comes in handy for getting you out of certain jams. For instance, if you need to make a column but aren't sure if it already exists:
+
+<pre>
+<code>if (!Schema.Table("Users").Column("FirstName").Exists())
+{
+    this.Create.Column("FirstName").OnTable("Users").AsAnsiString(128).Nullable();
+}
+</code></pre>
 
 Next up, [[Profiles]] are migrations that if specified, will always run regardless of what other migrations run.
