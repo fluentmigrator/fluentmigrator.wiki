@@ -11,11 +11,12 @@
 * For some migrations you do not need to provide a down action. See [[Auto Reversing Migrations]] for more.
 * If you are a Resharper user then checkout the [[Resharper File Template]]
 
-## Advanced Features of FluentMigrator
+## Advanced Features and Techniques of FluentMigrator
 
 * [[ApplicationContext: Passing parameters to Migrations]]
 * [[Dealing with Multiple Database Types]]
 * [[Filter migrations run based on Tags]]
+* [[Enforce migration version numbering rules]]
 
 ## Current Release
 
