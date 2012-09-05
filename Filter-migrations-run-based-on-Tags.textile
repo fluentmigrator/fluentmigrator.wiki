@@ -9,8 +9,8 @@ To facilitate this you can tag migrations (much like cucumber scenarios) and the
 
 Tags are assigned to migrations with an attribute/s:
 
-<pre><code>[Tag("DK", "NL", "UK")]
-[Tag("Staging", "Production")]
+<pre><code>[Tags("DK", "NL", "UK")]
+[Tags("Staging", "Production")]
 [Migration(1)]
 public class DoSomeStuffToEuropeanStagingAndProdDbs() { }
 </code></pre>
