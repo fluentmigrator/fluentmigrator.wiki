@@ -17,6 +17,7 @@
 * [[Dealing with Multiple Database Types]]
 * [[Filter migrations run based on Tags]]
 * [[Enforce migration version numbering rules]]
+* [[Create custom metadata for the VersionInfo table]]
 
 ## Contrib
 
