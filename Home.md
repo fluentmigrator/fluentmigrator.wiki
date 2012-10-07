@@ -22,7 +22,7 @@
 ## Contrib
 
 * [SchemaDump](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.SchemaDump) and here is a [sample](http://computeristsolutions.com/blog/posts/2011/4/dumping-existing-schema-with-fluentmigrator) using SchemaDump to write migrations. 
-* T4 Template for creating FM initial schemas - see the [google group discussion for more info](https://groups.google.com/forum/?fromgroups=#!searchin/fluentmigrator-google-group/t4$20initial$20schema$20generation/fluentmigrator-google-group/Zm0ubgSKTJs/eDwy0lWetBIJ) and here is the [direct link](http://twinforms.com/fm.zip).
+* [T4 Template](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.T4) for creating FM initial schemas. [[Guide to FluentMigrator.T4]]
 
 ## Current Release
 
