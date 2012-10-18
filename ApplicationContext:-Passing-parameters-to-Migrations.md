@@ -1,4 +1,4 @@
-ApplicationContext is an object passed in by the [Migration Runner][MigrationRunner] that is available to migrations to be used as a switch.
+ApplicationContext is an object passed in by the [Migration Runner](Migration Runners) that is available to migrations to be used as a switch.
 
 ## To set the ApplicationContext when running migrate.exe
 
