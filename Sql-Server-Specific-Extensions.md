@@ -33,3 +33,9 @@ If you want to turn on Identity Insert to be able to insert values into an ident
       .WithIdentityInsert()
       .Row(new { id = 1, name = "Foo 1" });
 
+## Add Identity Column with Seed and Increment
+
+If you want to create an identity column and specify the seed (the id to start with) and an increment (how much the id value should increase when inserting new rows) then use this extension method:
+
+    Create.Table("TestTable")
+    .WithColumn("Id").AsInt32().Identity(100,1)
