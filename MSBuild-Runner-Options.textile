@@ -42,6 +42,7 @@ The kind of database you are migrating against. Available choices are:
 * sqlserver2000 
 * sqlserver2005
 * sqlserver2008
+* sqlserver2012
 * sqlserverce
 * sqlserver
 * mysql
