@@ -31,6 +31,7 @@ The kind of database you are migrating against. Available choices are:
 * sqlserver2000 
 * sqlserver2005
 * sqlserver2008
+* sqlserver2012
 * sqlserverce
 * sqlserver
 * mysql
@@ -79,7 +80,7 @@ The name of the file to output the generated SQL to. The output option must be i
 
 h3. <notextile>--namespace, --ns=VALUE (optional)</notextile>
 
-The namespace contains the migrations you want to run. Default is all migrations found within the Target Assembly will be run.
+The namespace that contains the migrations you want to run. Default is all migrations found within the Target Assembly will be run.
 
 h3. <notextile>--steps=VALUE (optional)</notextile>
 
