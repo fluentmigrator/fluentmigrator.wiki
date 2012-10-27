@@ -27,7 +27,7 @@
 
 ## Current Release
 
-For the current [release 1.0.3](https://github.com/schambers/fluentmigrator/issues?milestone=3&state=closed) these are the [[Supported Databases]]
+For the current [release 1.0.4](https://github.com/schambers/fluentmigrator/issues?milestone=4&state=closed) these are the [[Supported Databases]]
 
 
 ## More Information on FluentMigrator
