@@ -27,7 +27,7 @@
 
 ## Current Release
 
-For the current [release 1.0.4](https://github.com/schambers/fluentmigrator/issues?milestone=4&state=closed) these are the [[Supported Databases]]
+For the current [release 1.0.4](https://github.com/schambers/fluentmigrator/issues?milestone=4&state=closed) these are the [[Supported Databases]]. Support added for Sql Server 2012 and Firebird.
 
 
 ## More Information on FluentMigrator
