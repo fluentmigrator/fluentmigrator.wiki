@@ -6,6 +6,8 @@ Currently supported databases:
 * Sql Server 2000
 * Sql Server 2005
 * Sql Server 2008
+* Sql Server 2012
 * Postgres
+* Firebird
 
 Support for SqlServerCe coming soon.
