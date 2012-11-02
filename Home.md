@@ -8,6 +8,7 @@
 
 ## More Features
 
+* [[Use inbuilt database functions when setting the default value]] (SystemMethods)
 * [[Sql Server Specific Extensions]]
 * For some migrations you do not need to provide a down action. See [[Auto Reversing Migrations]] for more.
 * If you are a Resharper user then checkout the [[Resharper File Template]]
