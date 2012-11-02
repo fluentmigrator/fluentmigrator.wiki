@@ -9,6 +9,7 @@ However, you can take advantage of some database functions to set the default va
 * CurrentUTCDateTime
 
 These are specific to each database, for example CurrentDateTime calls the GETDATE() function for Sql Server and the now() function for Postgres. By using WithDefault instead of WithDefaultValue, you can pass in one of the enum values.
+
     Create.Table("TestTable").WithColumn("Created").AsDateTime().Nullable().WithDefault(SystemMethods.CurrentDateTime);
 
 ### Implemented
