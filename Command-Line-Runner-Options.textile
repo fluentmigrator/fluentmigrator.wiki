@@ -106,7 +106,7 @@ h3. <notextile>--workingdirectory, --wd=VALUE (optional)</notextile>
 
 The directory to load SQL scripts specified by migrations from.
 
-h3. <notextile>--tags=VALUE</notextile>
+h3. <notextile>--tag=VALUE</notextile>
 
 Filters migrations to be run based on tags. See [[Filter migrations run based on Tags]]
 
