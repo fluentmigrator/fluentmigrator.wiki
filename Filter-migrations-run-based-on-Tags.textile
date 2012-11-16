@@ -17,7 +17,7 @@ public class DoSomeStuffToEuropeanStagingAndProdDbs() { }
 
 And the tags are entered into the command line like so: (Migrations with UK AND Production tags executed)
 
-<pre><code><migrate.exe command> --tags UK --tags Production</code></pre>
+<pre><code><migrate.exe command> --tag UK --tag Production</code></pre>
 
 For the Nant and Msbuild runners, there is a Tags option and tags are passed in as a comma-separated string.
 
