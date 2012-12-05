@@ -9,7 +9,7 @@ An example is below.  This uses a system where the migration version is of the f
 /// </summary>
 public class MyCustomMigrationAttribute : FluentMigrator.MigrationAttribute
 {
-    public LcmpMigrationAttribute(int branchnumber, int year, int month, int day, int hour, int minute, string author)
+    public MyCustomMigrationAttribute(int branchnumber, int year, int month, int day, int hour, int minute, string author)
        : base(CalculateValue(branchnumber, year, month, day, hour, minute))
    {
        this.Author = author;
