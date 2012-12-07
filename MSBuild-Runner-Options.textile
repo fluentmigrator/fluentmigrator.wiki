@@ -94,6 +94,10 @@ h3. Namespace (optional)
 
 The namespace contains the migrations you want to run. Default is all migrations found within the Target Assembly will be run.
 
+h3. Nested (optional)
+
+Whether migrations in nested namespaces should be included. Used in conjunction with the namespace option. This is a boolean switch so it can be set to @"True"@ or @"False"@.
+
 h3. Steps (optional)
 
 The number of versions to rollback if the task is 'rollback'. Default is 1.
