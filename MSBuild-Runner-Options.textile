@@ -73,7 +73,8 @@ The task you want FluentMigrator to perform. Available choices are:
 * @migrate:down@ 
 * @rollback@
 * @rollback:toversion@
-* @rollback:all@ 
+* @rollback:all@
+* @listmigrations@
 
 Default is 'migrate'.
 
