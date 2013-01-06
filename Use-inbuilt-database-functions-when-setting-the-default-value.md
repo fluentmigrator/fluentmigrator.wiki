@@ -2,11 +2,12 @@ It is possible to set the default value when creating or altering a column. To j
 
     Create.Table("TestTable").WithColumn("Name").AsString().Nullable().WithDefaultValue("test");
 
-However, you can take advantage of some database functions to set the default value. The SystemMethods enum contains four database functions:
+However, you can take advantage of some database functions to set the default value. The SystemMethods enum contains five database functions:
 * NewGuid
 * NewSequentialId
 * CurrentDateTime
 * CurrentUTCDateTime
+* CurrentUser
 
 These are specific to each database, for example CurrentDateTime calls the GETDATE() function for Sql Server and the now() function for Postgres. By using WithDefault instead of WithDefaultValue, you can pass in one of the enum values.
 
@@ -14,11 +15,10 @@ These are specific to each database, for example CurrentDateTime calls the GETDA
 
 ### Implemented
 
-* Sql Server all 4 functions implemented
-* Postgres 2 functions implemented - NewGuid and CurrentDateTime (Note: need to run the script share/contrib/uuid-ossp.sql to install the uuid_generate4 function for NewGuid to work)
+* Sql Server all 5 functions implemented
+* Postgres 4 functions implemented - NewGuid, CurrentUser, CurrentDateTime and CurrentUTCDateTime (Note: need to run the script share/contrib/uuid-ossp.sql to install the uuid_generate4 function for NewGuid to work)
 * Firebird 2 functions implemented - NewGuid and CurrentDateTime
 * Sqlite 1 function implemented - CurrentDateTime
 * Oracle 1 function implemented - NewGuid
-* MySql no functions implemented
+* MySql 1 function implemented - CurrentDateTime
 * Jet no functions implemented
-
