@@ -16,5 +16,6 @@ FluentMigrator can  automatically figure out the down command and revert the ren
 * Create.Index
 * Create.ForeignKey
 * Create.Schema
+* Delete.ForeignKey
 * Rename.Table
 * Rename.Column
