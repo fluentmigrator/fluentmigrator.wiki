@@ -61,7 +61,7 @@ The task you want FluentMigrator to perform. Available choices are:
 * @migrate@ (same as migrate:up)
 * @migrate:down@ 
 * @rollback@
-* @rollback:toversion@
+* @rollback:toversion@ (used in conjuction with the @--version@ switch. Will rollback all versions down to the specified version, not including the specified version)
 * @rollback:all@
 * @listmigrations@
 
