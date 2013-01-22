@@ -12,6 +12,12 @@ Allows you to create a table, column, index, foreign key and schema.
     .WithColumn("Name").AsString().NotNullable();
 </code></pre>
 
+<pre>
+<code>Create.ForeignKey() // You can give the FK a name or just let Fluent Migrator default to one
+    .FromTable("Users").ForeignColumn("CompanyId")
+                  .ToTable("Company").PrimaryColumn("Id");
+</code></pre>
+
 Example extensions can be found in the "example MigrationExtensions.cs.":https://github.com/schambers/fluentmigrator/blob/master/src/FluentMigrator.Example/FluentMigrator.Example/Migrations/MigrationExtensions.cs
 
 Otherwise, you can replace WithIdColumn with <pre><code>.WithColumn("Id").AsInt32().NotNullable().PrimaryKey().Identity();</code></pre>
