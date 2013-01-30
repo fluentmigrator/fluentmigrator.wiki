@@ -38,3 +38,18 @@ namespace Migrations
     }
 }
 ```
+
+# Overriding the DefaultVersionTableMetaData class
+
+If you want to keep most of the default values and just change one or two of the properties. Then you can create a class that inherits from DefaultVersionTableMetaData and override the property to be changed. Don't forget to add the VersionTableMetaData attribute to the class.
+
+```c#
+[VersionTableMetaData]
+public class VersionTable : DefaultVersionTableMetaData
+{
+    public override string ColumnName
+    {
+        get { return "Version"; }
+    }
+}
+```
