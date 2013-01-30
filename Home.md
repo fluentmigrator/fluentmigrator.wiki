@@ -10,6 +10,7 @@
 
 * [[Use inbuilt database functions when setting the default value]] (SystemMethods)
 * [[Sql Server Specific Extensions]]
+* [[Raw Sql Helper for inserting data]]
 * For some migrations you do not need to provide a down action. See [[Auto Reversing Migrations]] for more.
 * If you are a Resharper user then checkout the [[Resharper File Template]]
 
@@ -27,6 +28,8 @@
 * [T4 Template](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.T4) for creating FM initial schemas. [[Guide to FluentMigrator.T4]]
 
 ## Current Release
+
+* [Release Notes](https://github.com/schambers/fluentmigrator/wiki/Release-Notes)
 
 For the current [release 1.0.6](https://github.com/schambers/fluentmigrator/issues?milestone=6&state=closed) these are the [[Supported Databases]]. Support added for Sql Server 2012, Firebird and the DotConnect driver for Oracle from Devart.
 
