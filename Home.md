@@ -1,3 +1,14 @@
+## Install from Nuget
+To get the .NET 4.0 on x86 (32-bit) version of the Runner:
+```
+Install-Package FluentMigrator
+```
+or
+```
+Install-Package FluentMigrator.Tools
+```
+for the x64 and .NET 3.5, 4.0 versions of the Runner.
+
 ## Getting Started
 
 * Check out the tour of FluentMigrator starting with [[Getting FluentMigrator]]
