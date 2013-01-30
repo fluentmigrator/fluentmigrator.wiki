@@ -28,7 +28,7 @@
 
 ## Current Release
 
-For the current [release 1.0.5](https://github.com/schambers/fluentmigrator/issues?milestone=5&state=closed) these are the [[Supported Databases]]. Support added for Sql Server 2012, Firebird and the DotConnect driver for Oracle from Devart.
+For the current [release 1.0.6](https://github.com/schambers/fluentmigrator/issues?milestone=6&state=closed) these are the [[Supported Databases]]. Support added for Sql Server 2012, Firebird and the DotConnect driver for Oracle from Devart.
 
 
 ## More Information on FluentMigrator
