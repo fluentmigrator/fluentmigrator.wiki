@@ -9,5 +9,4 @@ Currently supported databases:
 * Sql Server 2012
 * Postgres
 * Firebird
-
-Support for SqlServerCe coming soon.
+* SqlServerCe
