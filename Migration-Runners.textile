@@ -98,7 +98,7 @@ See [[MSBuild Runner Options]] for a complete list of options.
 
 h2. Rake Runner
 
-Requires "Albacore":https://github.com/derickbailey/Albacore
+Requires "Albacore":https://github.com/Albacore/Albacore
 
 <pre>
 <code>
