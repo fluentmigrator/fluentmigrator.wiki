@@ -4,7 +4,7 @@ For Resharper users a File Template that can be accessed from the quick menu (Al
 
 ## A Starter Template
 
-A starter File Template (Migration.DotSettings) for FluentMigrator migrations can be found in the [docs folder](https://github.com/schambers/fluentmigrator/tree/master/doc/VisualStudioTemplates).
+A starter File Template (Migration.DotSettings) for FluentMigrator migrations can be found in the [docs folder](https://github.com/schambers/fluentmigrator/tree/master/doc/VisualStudioTemplates). It can be tricky to find the download url for a single file from Github, so if you have downloaded the html for the github page by accident, the direct download url is https://github.com/schambers/fluentmigrator/raw/master/doc/VisualStudioTemplates/Migration.DotSettings (which is the same url as the Raw button in Github).
 
 In the template are a couple of macros that set the namespace to the current assembly's namespace, class name to the filename and the migration attribute to the current date in yyyyMMddHHmm format.
 
