@@ -29,3 +29,6 @@ A list of all of the 65+ contributors to FluentMigrator. Their pull requests are
 * [duereg](https://github.com/duereg) (Matt)
 * [Ashthos](https://github.com/Ashthos)
 * [thomasvm](https://github.com/thomasvm) (Thomas Van Machelen)
+* [remids](https://github.com/remids)
+* [AlexCuse](https://github.com/AlexCuse) (Alex Ullrich)
+* [tgmayfield](https://github.com/tgmayfield) (Thomas G Mayfield)
