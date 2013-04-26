@@ -1,5 +1,6 @@
 A list of all of the 65+ contributors to FluentMigrator. Their pull requests are what keeps FluentMigrator alive and growing!
 
+* [nkohari](https://github.com/nkohari) (Nate Kohari - did the [initial commit](https://github.com/schambers/fluentmigrator/commit/9acd6093fb5481862ed1c0c1fc507dea41ecfa6d))
 * [qntmfred](https://github.com/qntmfred) (Ken)
 * [tgjones](https://github.com/tgjones) (Tim Jones)
 * [pkrakowiak](https://github.com/pkrakowiak) (Paweł Krakowiak)
