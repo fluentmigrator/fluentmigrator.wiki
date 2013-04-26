@@ -23,4 +23,6 @@ A list of all of the 65+ contributors to FluentMigrator. Their pull requests are
 * [Clart](https://github.com/Clart)
 * [redsolo](https://github.com/redsolo) (Erik Ramfelt)
 * [ilude](https://github.com/ilude) (Mike Glenn)
-
+* [sma-msc](https://github.com/sma-msc) (Michael Schuler)
+* [dabide](https://github.com/dabide) (David A. Sjøen)
+* [perfp](https://github.com/perfp) (Per-Frode Pedersen)
