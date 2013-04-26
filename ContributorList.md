@@ -32,3 +32,7 @@ A list of all of the 65+ contributors to FluentMigrator. Their pull requests are
 * [remids](https://github.com/remids)
 * [AlexCuse](https://github.com/AlexCuse) (Alex Ullrich)
 * [tgmayfield](https://github.com/tgmayfield) (Thomas G Mayfield)
+* [kberridge](https://github.com/kberridge) (Kevin Berridge)
+* [paulbatum](https://github.com/paulbatum) (Paul Batum)
+* [gliljas](https://github.com/gliljas) (Gunnar Liljas)
+* [Ang3lFir3](https://github.com/Ang3lFir3) (Eric Ridgeway)
