@@ -9,6 +9,8 @@ Install-Package FluentMigrator.Tools
 ```
 for the x86, x64 and .NET 3.5, 4.0 versions of the Runner.
 
+The command line exe and the NAnt and MSBuild dlls are located in the nuget package. For example, for the FluentMigrator.Tools package, the Migrate.exe is located in the _.\packages\FluentMigrator.Tools.1.0.6.0\tools\AnyCPU\40_ directory.
+
 ## Getting Started
 
 * Check out the tour of FluentMigrator starting with [[Getting FluentMigrator]]
