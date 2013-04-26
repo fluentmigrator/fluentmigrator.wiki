@@ -26,3 +26,6 @@ A list of all of the 65+ contributors to FluentMigrator. Their pull requests are
 * [sma-msc](https://github.com/sma-msc) (Michael Schuler)
 * [dabide](https://github.com/dabide) (David A. Sjøen)
 * [perfp](https://github.com/perfp) (Per-Frode Pedersen)
+* [duereg](https://github.com/duereg) (Matt)
+* [Ashthos](https://github.com/Ashthos)
+* [thomasvm](https://github.com/thomasvm) (Thomas Van Machelen)
