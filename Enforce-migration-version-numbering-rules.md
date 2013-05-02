@@ -17,7 +17,7 @@ public class MyCustomMigrationAttribute : FluentMigrator.MigrationAttribute
    public string Author { get; private set; }
    private static long CalculateValue(int branchnumber, int year, int month, int day, int hour, int minute)
    {
-      return branchnumber* 1000000000000L + year * 100000000L + month * 100000L + day * 10000L + hour * 100L + minute;
+      return branchnumber* 1000000000000L + year * 100000000L + month * 1000000L + day * 10000L + hour * 100L + minute;
    }
 }
 </pre></code>
