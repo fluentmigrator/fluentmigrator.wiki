@@ -45,7 +45,7 @@ The command line exe and the NAnt and MSBuild dlls are located in the nuget pack
 
 * [Release Notes](https://github.com/schambers/fluentmigrator/wiki/Release-Notes)
 
-For the current [release 1.0.6](https://github.com/schambers/fluentmigrator/issues?milestone=6&state=closed) these are the [[Supported Databases]]. Support added for Sql Server 2012, Firebird and the DotConnect driver for Oracle from Devart.
+For the current [release 1.1.0](https://github.com/schambers/fluentmigrator/issues?milestone=7&state=closed) these are the [[Supported Databases]]. Support added for Transaction Per Migration.
 
 
 ## More Information on FluentMigrator
