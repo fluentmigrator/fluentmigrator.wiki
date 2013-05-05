@@ -56,3 +56,4 @@ For the current [release 1.0.6](https://github.com/schambers/fluentmigrator/issu
 
 * [[Code Formatting]]
 * [[Line endings in git]]
+* [[ContributorList]]
