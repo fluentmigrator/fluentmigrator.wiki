@@ -17,6 +17,7 @@
 * [[Raw Sql Helper for inserting data]]
 * [[Auto Reversing Migrations]]
 * [[Resharper File Template]]
+* [[Transaction Modes for the Migration Runner]]
 
 ***
 ## Advanced Features and Techniques of FluentMigrator

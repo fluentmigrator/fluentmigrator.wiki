@@ -26,6 +26,7 @@ The command line exe and the NAnt and MSBuild dlls are located in the nuget pack
 * [[Raw Sql Helper for inserting data]]
 * For some migrations you do not need to provide a down action. See [[Auto Reversing Migrations]] for more.
 * If you are a Resharper user then checkout the [[Resharper File Template]]
+* [[Transaction Modes for the Migration Runner]]
 
 ## Advanced Features and Techniques of FluentMigrator
 
