@@ -39,3 +39,9 @@ If you want to create an identity column and specify the seed (the id to start w
 
     Create.Table("TestTable")
     .WithColumn("Id").AsInt32().Identity(100,1)
+
+## Insert data as an Explicit Unicode String
+
+If you want to explicitly insert a string as Unicode then use the ExplicitUnicodeString class:
+
+    Insert.IntoTable("TestTable").Row(new { Name = new ExplicitUnicodeString("T平仮名") });
