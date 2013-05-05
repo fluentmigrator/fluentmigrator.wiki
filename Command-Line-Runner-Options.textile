@@ -119,6 +119,10 @@ h3. <notextile>--context=VALUE</notextile>
 
 A string argument that can be used in a migration. See [[ApplicationContext: Passing parameters to Migrations]]
 
+h3. <notextile>--transaction-per-session, --tps (optional)</notextile>
+
+The default transaction is one transaction per migration. Run migrations in one transaction per session (task) instead.
+
 h3. <notextile>--help, -h, -?</notextile>
 
 Displays help menu.
