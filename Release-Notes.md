@@ -2,6 +2,29 @@
 
 Nuget package: http://nuget.org/packages/FluentMigrator/
 
+## 1.1.0
+Released: Sunday, May 05, 2013
+
+In the [1.1.0](https://github.com/schambers/fluentmigrator/issues?milestone=7&state=closed) release, the major focus has been the refactoring of the MigrationRunner to allow two transaction modes. Up to this release, there has been one mode, Transaction-Per-Session. This means that if two migrations or more migrations are run together during the same task (e.g. migrate up or down) then this occurs in the same transaction and if one of the migrations fails then all the migrations are rolled back. We are introducing a new mode called Transaction-Per-Migration. This mode means that each migration is run in its own transaction and allows selected migrations to be run with no transaction. This allows migrations to be able to do tasks like creating full-text indexes which cannot be run in a transaction.
+
+Features:
+
+* Transaction per migration [@tommarien](https://github.com/tommarien)
+* New TransactionBehavior attribute that allows a migration to run with no transaction. Idea and original PR from [@ericklaus](https://github.com/ericklaus), implementation by [@tommarien](https://github.com/tommarien)
+* Validation for Migrations. Previously when an error has been made in a migration (like forgetting the table name in the Create.Table expression) an exception has been thrown and the user sees a stacktrace. This will make MigrationRunner return a friendly error instead if there is a validation rule. [@daniellee](https://github.com/daniellee)
+* Added transaction handling to Jet [@dabide](https://github.com/dabide)
+* Support for [Auto Reversing](https://github.com/schambers/fluentmigrator/wiki/Auto-Reversing-Migrations) of CreateConstraintExpression for Firebird [@concept-hf](https://github.com/concept-hf)
+* SQL Server specific - ExplicitUnicodeString class for the Insert expression that prefixes a string with N'Text' allowing the contents to be treated as explicit Unicode. [@Ashthos](https://github.com/Ashthos)
+
+Bug fixes:
+
+* Create.UniqueConstraint for Postgres did not support the InSchema expression. [@tommarien](https://github.com/tommarien)
+* Sqlite - Incorrect quoting of identifers causing problems in the where clause. Changed to double quotes instead of single quotes. [@ClockworkPenguin](https://github.com/ClockworkPenguin)
+* All custom exceptions deriving from ApplicationException caused problems in WinRT. Fixed to derive from System.Exception instead. [@tommarien](https://github.com/tommarien)
+* Split a batched SQL string into separate statements for SQLServerCE [@redsolo](https://github.com/redsolo)
+* Sealed the down method on ForwardOnlyMigration [@MatthewLymer](https://github.com/MatthewLymer)
+* The FormatDateTime() call in the JetQuoter is was returning "YYYY-02-DD 08:23:15" for 2/14/2013 8:23:15. A change made to lowercase the Ys and Ds, yielding "2013-02-14 08:23:15". [@tgmayfield](https://github.com/tgmayfield)
+
 ## 1.0.6
 
 Released: Monday, December 31, 2012
