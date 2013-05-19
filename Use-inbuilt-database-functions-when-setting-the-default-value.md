@@ -16,7 +16,7 @@ These are specific to each database, for example CurrentDateTime calls the GETDA
 ### Implemented
 
 * Sql Server all 5 functions implemented
-* Postgres 4 functions implemented - NewGuid, CurrentUser, CurrentDateTime and CurrentUTCDateTime (Note: need to run the script share/contrib/uuid-ossp.sql to install the uuid_generate4 function for NewGuid to work)
+* Postgres 4 functions implemented - NewGuid, CurrentUser, CurrentDateTime and CurrentUTCDateTime (Note: need to run the script share/contrib/uuid-ossp.sql to install the uuid_generate4 function for NewGuid to work. For Postgres 9.1 and 9.2 use this command: CREATE EXTENSION "uuid-ossp"; to install the function.)
 * Firebird 2 functions implemented - NewGuid and CurrentDateTime
 * Sqlite 1 function implemented - CurrentDateTime
 * Oracle 1 function implemented - NewGuid
