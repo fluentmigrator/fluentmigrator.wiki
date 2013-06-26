@@ -2,6 +2,28 @@
 
 Nuget package: http://nuget.org/packages/FluentMigrator/
 
+## 1.1.1
+Released: Wednesday, June 26, 2013
+
+The [1.1.1](https://github.com/schambers/fluentmigrator/issues?milestone=9&state=closed) was a small bugfix/improvement release.
+
+Features:
+
+* Expose connectionstring within a migration [@daniellee](https://github.com/daniellee)
+* Autoscript migration [@speccabit](https://github.com/speccabit)
+* SqlServer Extension: Indexes with include columns [@matthewdunsdon](https://github.com/matthewdunsdon)
+* SqlLiteSchemaDumper [@dsoronda](https://github.com/dsoronda)
+
+Bug fixes:
+
+* Oracle: ALTER COLUMN without changing nullability [@swalters](https://github.com/swalters)
+* Oracle: ALTER COLUMN to nullable [@vgrigoriu](https://github.com/vgrigoriu)
+* MsBuild Runner: Tags didn't work as they should [@daniellee](https://github.com/daniellee)
+* MySql: Remapping Money Type [@tommarien](https://github.com/tommarien)
+* PostgreSQL: ALTER COLUMN nullable to not nullable [@daniellee](https://github.com/daniellee)
+* SqlServer: ALTER COLUMN WithDefault(SystemMethods.NewGuid()) [@daniellee](https://github.com/daniellee)
+* SqlServer: ALTER COLUMN WithDefault(SystemMethods.CurrentDateTime()) [@daniellee](https://github.com/daniellee)
+
 ## 1.1.0
 Released: Sunday, May 05, 2013
 
