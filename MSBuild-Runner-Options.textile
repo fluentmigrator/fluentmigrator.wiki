@@ -63,7 +63,23 @@ When specifying a named connection string, FluentMigrator searchs for it in this
 
 h3. ConnectionStringConfigPath (optional)
 
-The path of the config file where the connection string named by is found. If not specified, it defaults to lookup order specified @--connectionString@ parameter documentation
+The path of the config file where the connection string named by is found. This parameter is used together with the @Connection@ parameter, the @Connection@ parameter specifies the name of the connection string in the config file. If the config file looks like this:
+
+<pre>
+<code>
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <connectionStrings>
+    <clear />
+    <add name="SRVConnectionString" connectionString="server=SQLEXPRESS;uid=test;pwd=test;database=FluentMigrator"/>
+  </connectionStrings>
+</configuration>
+</code>
+</pre>
+
+Then the @Connection@ parameter should be set to SRVConnectionString.
+
+If not specified, it defaults to lookup order specified @Connection@ parameter documentation
 
 h3. Task (optional)
 
