@@ -1,4 +1,4 @@
-Frequently, it is useful for a project to employ a specific system for migration version numbering. A useful technique for simplying and encoding this system is with a custom attribute that inherits from `MigrationAttribute`.  
+Frequently, it is useful for a project to employ a specific system for migration version numbering. A useful technique for simplifying and encoding this system is with a custom attribute that inherits from `MigrationAttribute`.  
 
 An example is below.  This uses a system where the migration version is of the format BBYYYYMMDDHHMM, where BB is a branch, YYYY is year, MM is date, and so on.
 
