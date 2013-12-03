@@ -1,9 +1,8 @@
 Frequently, it is useful for a project to employ a specific system for migration version numbering. A useful technique for simplifying and encoding this system is with a custom attribute that inherits from `MigrationAttribute`.  
 
-An example is below.  This uses a system where the migration version is of the format BBYYYYMMDDHHMM, where BB is a branch, YYYY is year, MM is date, and so on.
+An example is below.  This uses a system where the migration version is of the format BBYYYYMMDDHHMM, where BB is a branch, YYYY is year, MM is month, and so on.
 
-<code>
-<pre>
+```csharp
 /// <summary>
 /// Mark all migrations with this INSTEAD of [Migration].
 /// </summary>
@@ -20,13 +19,15 @@ public class MyCustomMigrationAttribute : FluentMigrator.MigrationAttribute
       return branchnumber* 1000000000000L + year * 100000000L + month * 1000000L + day * 10000L + hour * 100L + minute;
    }
 }
-</pre></code>
+```
 
 A migration class that uses this attribute might look like this:
 
-    [MyCustomMigration(author: "Scott Stafford", changeRequest: 12, year: 2012, month: 8, day: 7, hour: 14, minute: 01)]
-    public class TestLcmpMigration : Migration
-    {
-        public override void Down() { /* ... */ }
-        public override void Up() { /* ... */ }
-    }
+```csharp
+[MyCustomMigration(author: "Scott Stafford", changeRequest: 12, year: 2012, month: 8, day: 7, hour: 14, minute: 01)]
+public class TestLcmpMigration : Migration
+{
+    public override void Down() { /* ... */ }
+    public override void Up() { /* ... */ }
+}
+```
