@@ -2,6 +2,9 @@
 
 Nuget package: http://nuget.org/packages/FluentMigrator/
 
+## Moved to github releases
+see https://github.com/schambers/fluentmigrator/releases
+
 ## 1.1.1
 Released: Wednesday, June 26, 2013
 
