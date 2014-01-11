@@ -11,5 +11,5 @@ These are blog posts by users of FluentMigrator
 * http://nexussharp.wordpress.com/2011/12/18/fluentmigrator-part-ii/
 * http://roundcrisis.com/2010/04/02/fluentmigrator-composite-index/
 * http://www.dllshepherd.net/2011/03/fluentmigrator-introduction.html
-* http://computeristsolutions.com/blog/posts/2011/4/dumping-existing-schema-with-fluentmigrator
+* http://www.computeristsolutions.com/#/blog/posts/2011/04/dumping-existing-schema-with-fluentmigrator
 * http://thomasvm.github.com/blog/2012/12/10/launch-fluentmigrator-from-within-visual-studio/
