@@ -38,7 +38,7 @@ The command line exe and the NAnt and MSBuild dlls are located in the nuget pack
 
 ## Contrib
 
-* [SchemaDump](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.SchemaDump) and here is a [sample](http://computeristsolutions.com/blog/posts/2011/4/dumping-existing-schema-with-fluentmigrator) using SchemaDump to write migrations. 
+* [SchemaDump](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.SchemaDump) and here is a [sample](https://gist.github.com/rebootd/924680#file-sqlschemadumpwriter) using SchemaDump to write migrations. 
 * [T4 Template](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.T4) for creating FM initial schemas. [[Guide to FluentMigrator.T4]]
 
 ## Current Release
