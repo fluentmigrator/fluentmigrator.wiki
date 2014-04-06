@@ -63,7 +63,7 @@ A list of all of the 65+ contributors to FluentMigrator. Their pull requests are
 * [mallen](https://github.com/mallen) (Mark Allen)
 * [zidad](https://github.com/zidad) (Wiebe Tijsma)
 * [abusby](https://github.com/abusby) (Andrew Busby)
-* [jcoffman](https://github.com/jcoffman) (Josh Coffman)
+* [rebootd](https://github.com/rebootd) (Josh Rebootd)
 * [daniellee](https://github.com/daniellee) (Daniel Lee)
 * [tommarien](https://github.com/tommarien) (Tom Marien)
 * [schambers](https://github.com/schambers) (Sean Chambers)
