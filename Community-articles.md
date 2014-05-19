@@ -7,8 +7,7 @@ These are blog posts by users of FluentMigrator
 * http://danlimerick.wordpress.com/2011/09/30/creating-nuget-packages-with-rake-and-albacore-2/
 * http://manfredlange.blogspot.se/2011/11/fluent-nhibernate-and-fluent-migrator.html
 * http://www.codeproject.com/Articles/402430/Using-FluentMigrator-with-MSBuild
-* http://nexussharp.wordpress.com/2011/12/09/fluentmigrator-database-migrations-done-right/
-* http://nexussharp.wordpress.com/2011/12/18/fluentmigrator-part-ii/
+* http://tommarien.github.io/blog/categories/fluentmigrator/
 * http://roundcrisis.com/2010/04/02/fluentmigrator-composite-index/
 * http://www.dllshepherd.net/2011/03/fluentmigrator-introduction.html
 * http://www.computeristsolutions.com/#/blog/posts/2011/04/dumping-existing-schema-with-fluentmigrator
