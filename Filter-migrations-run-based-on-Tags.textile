@@ -24,7 +24,7 @@ For the Nant and Msbuild runners, there is a Tags option and tags are passed in 
 MSBuild:
 <pre><code><Migrate Database="sqlserver2008"
 	Connection="server=.\SQLEXPRESS;uid=testfm;pwd=test;Trusted_Connection=yes;database=FluentMigrator"
-	Target="Migrations" Tags="Dev,Prod"></code></pre>
+	Target="Migrations" Tags="UK,Production"></code></pre>
 
 Nant:
 
@@ -32,5 +32,5 @@ Nant:
 	database="sqlserver2008"
 	connection="server=.\SQLEXPRESS;uid=testfm;pwd=test;Trusted_Connection=yes;database=FluentMigrator"
 	target="./Migrations/bin/Debug/Migrations.dll"
-	tags="Dev,Test"
+	tags="UK,Production"
 /></code></pre>
