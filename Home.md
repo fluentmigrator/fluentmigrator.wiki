@@ -45,7 +45,7 @@ The command line exe and the NAnt and MSBuild dlls are located in the nuget pack
 
 * [Release Notes](https://github.com/schambers/fluentmigrator/wiki/Release-Notes)
 
-For the current [release 1.1.0](https://github.com/schambers/fluentmigrator/issues?milestone=7&state=closed) these are the [[Supported Databases]]. Support added for Transaction Per Migration.
+For the current [release 1.3.0](https://github.com/schambers/fluentmigrator/issues?q=milestone%3A1.3.0) these are the [[Supported Databases]]. Support added for DB2.
 
 
 ## More Information on FluentMigrator
