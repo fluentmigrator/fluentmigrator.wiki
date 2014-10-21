@@ -6,8 +6,7 @@ Migrations can be run out of sequence if they are checked in out of sequence. Fo
 
 Since you define both a UP and DOWN for each migration, it's possible to move forward and backwards in migrations at any point in time. The only caveat is that migrating down is destructive as tables and/or rows are being deleted in the process. Be sure to have a backup first if you want to keep the data.
 
-<pre>
-<code>
+``` csharp
 [Migration(1)]
 public class CreateUserTable : Migration
 {
@@ -21,8 +20,7 @@ public class CreateUserTable : Migration
         Delete.Table("Users");
     }
 }
-</code>
-</pre>
+```
 
 When you are migrating TO version 1 (if the database is empty for instance), then the migration code in the Up() method will be called creating a table called "Users" in the database.
 
@@ -30,8 +28,8 @@ When you are migrating to a version BEFORE version 1 (for instance version 0), t
 
 Here's another sample migration that goes a little more in depth
 
-<pre>
-<code>[Migration(1)]
+``` csharp
+[Migration(1)]
 public class TestCreateAndDropTableMigration: Migration
 {
 	public override void Up()
@@ -62,7 +60,8 @@ public class TestCreateAndDropTableMigration: Migration
 		Delete.Table("TestTable2");
 		Delete.Table("TestTable");
 	}
-}</code></pre>
+}
+```
 
 
 Diving further into FM, we look at the [[Fluent Interface]] to make more useful migrations.
