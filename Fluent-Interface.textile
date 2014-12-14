@@ -85,7 +85,7 @@ Allows you to insert a row into a table using an anonymous type for the rows con
 <pre>
 <code>Delete.FromTable("Users").AllRows(); // delete all rows
 Delete.FromTable("Users").Row(new { FirstName = "John" }); // delete all rows with FirstName==John
-Delete.FromTable("User").IsNull("Username"); //Delete all rows where Username is null
+Delete.FromTable("Users").IsNull("Username"); //Delete all rows where Username is null
 </code></pre>
 
 <pre>
