@@ -3,8 +3,8 @@ By implementing the IVersionTableMetaData interface you can change the defaults 
 * TableName (default is VersionInfo)
 * ColumnName (default is Version)
 * UniqueIndexName (default is UC_Version)
-* DescriptionColumnName (default is "Description")
-* AppliedOnColumnName (default is "AppliedOn")
+* DescriptionColumnName - the name of the last migration applied (default is "Description")
+* AppliedOnColumnName - the datetime of when the last migration was applied (default is "AppliedOn")
 
 In the same assembly that your migrations are located, create a new class (it has to be public) that implements the IVersionTableMetaData interface and decorate the class with the VersionTableMetaData attribute. FluentMigrator will automatically find this and use it instead of the default settings.
 
