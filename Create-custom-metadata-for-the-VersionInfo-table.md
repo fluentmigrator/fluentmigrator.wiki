@@ -1,8 +1,10 @@
-By implementing the IVersionTableMetaData interface you can change the defaults for the VersionInfo table. The interface exposes four properties:
+By implementing the IVersionTableMetaData interface you can change the defaults for the VersionInfo table. The interface exposes six properties:
 * SchemaName (default is empty)
 * TableName (default is VersionInfo)
 * ColumnName (default is Version)
 * UniqueIndexName (default is UC_Version)
+* DescriptionColumnName (default is "Description")
+* AppliedOnColumnName (default is "AppliedOn")
 
 In the same assembly that your migrations are located, create a new class (it has to be public) that implements the IVersionTableMetaData interface and decorate the class with the VersionTableMetaData attribute. FluentMigrator will automatically find this and use it instead of the default settings.
 
@@ -34,6 +36,16 @@ namespace Migrations
         public string UniqueIndexName
         {
             get { return "UC_Version"; }
+        }
+
+        public virtual string AppliedOnColumnName
+        {
+            get { return "AppliedOn"; }
+        }
+
+        public virtual string DescriptionColumnName
+        {
+            get { return "Description"; }
         }
     }
 }
