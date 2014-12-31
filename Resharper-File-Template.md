@@ -10,6 +10,8 @@ In the template are a couple of macros that set the namespace to the current ass
 
 The second Resharper DotSettings file (StandardAndAutoReversingMigrations.DotSettings) contains two File Templates, one for normal migration and one for [[Auto Reversing Migrations]].
 
+The third Resharper DotSettings file (ForwardOnlyMigration.DotSettings) contains one File Template for Forward Only Migrations (has no Down, only an Up).
+
 ## Importing A Template
 
 1. In Visual Studio click on the Resharper menu and open Templates Explorer and then open the File Templates tab.
