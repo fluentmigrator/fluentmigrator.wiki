@@ -142,3 +142,10 @@ The default transaction is one transaction per migration so the default for this
 h3. <notextile>--help, -h, -?</notextile>
 
 Displays help menu.
+
+h3. <notextile>--providerswitches=VALUE</notextile>
+
+Specify provider specific options for instance
+- (Oracle) QUOTEDIDENTIFIERS=TRUE, which will quote identifiers always
+
+Displays help menu.
