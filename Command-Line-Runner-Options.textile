@@ -147,5 +147,3 @@ h3. <notextile>--providerswitches=VALUE</notextile>
 
 Specify provider specific options for instance
 - (Oracle) QUOTEDIDENTIFIERS=TRUE, which will quote identifiers always
-
-Displays help menu.
