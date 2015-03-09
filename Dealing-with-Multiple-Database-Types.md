@@ -45,3 +45,4 @@ The current database types supported are:
 * Oracle
 * Jet
 * Sqlite
+* SAP HANA
