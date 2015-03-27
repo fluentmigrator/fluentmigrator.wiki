@@ -28,18 +28,23 @@ The assembly containing the migrations you want to execute.
 h3. <notextile>--provider, --dbtype, --db=VALUE (required)</notextile>
 
 The kind of database you are migrating against. Available choices are: 
-* sqlserver2000 
-* sqlserver2005
-* sqlserver2008
-* sqlserver2012
-* sqlserverce
-* sqlserver
-* mysql
-* postgres
-* oracle
-* oraclemanaged
-* sqlite
-* jet
+* Db2
+* DotConnectOracle
+* Firebird
+* Hana
+* Jet
+* MySql
+* Oracle
+* OracleManaged
+* Postgres
+* SQLite
+* SqlServer
+* SqlServer2000
+* SqlServer2005
+* SqlServer2008
+* SqlServer2012
+* SqlServer2014
+* SqlServerCe
 
 h3. <notextile>--connectionString, --connection, --conn, -c=VALUE</notextile> (required or @connectionStringName@)
 
