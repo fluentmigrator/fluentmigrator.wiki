@@ -1,7 +1,7 @@
 It is possible to set the default value when creating or altering a column. To just set a value you can use the following fluent syntax:
-
+```cs
     Create.Table("TestTable").WithColumn("Name").AsString().Nullable().WithDefaultValue("test");
-
+```
 However, you can take advantage of some database functions to set the default value. The SystemMethods enum contains five database functions:
 * NewGuid
 * NewSequentialId
