@@ -14,8 +14,7 @@ h2. NAnt Runner
 
 See [[Nant Runner Options]] for a complete list of options.
  
-<pre>
-<code>
+```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <project name="fluentmigrator" xmlns="http://nant.sf.net/release/0.85/nant.xsd" default="migrate">
 	<loadtasks assembly="../../build/FluentMigrator.NAnt.dll" />
@@ -49,15 +48,13 @@ See [[Nant Runner Options]] for a complete list of options.
 		/>
 	</target>
 </project>
-</code>
-</pre>
+```
 
 h2. MSBuild Runner
 
 See [[MSBuild Runner Options]] for a complete list of options.
 
-<pre>
-<code>
+```xml
 <?xml version="1.0"?>
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Migrate">
 
@@ -93,8 +90,7 @@ See [[MSBuild Runner Options]] for a complete list of options.
   </Target>
 
 </Project>
-</code>
-</pre>
+```
 
 h2. Rake Runner
 
