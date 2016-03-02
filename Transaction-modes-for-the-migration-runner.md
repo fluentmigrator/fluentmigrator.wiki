@@ -5,9 +5,9 @@ There are two modes, Transaction-Per-Session and Transaction-Per-Migration. The 
 This mode means that each migration is run in its own transaction and allows selected migrations to be run with no transaction. This allows migrations to be able to do tasks like creating full-text indexes which cannot be run in a transaction.
 
 This mode can be used in combination with the new TransactionBehavior attribute.
-
-    [Migration(201304210958, TransactionBehavior.None)]
-
+```cs
+[Migration(201304210958, TransactionBehavior.None)]
+```
 For this migration it will be run outside of a transaction. The default value for TransactionBehavior is Default which means the migration will be run in a transaction.
 
 ## Transaction-Per-Session ##
