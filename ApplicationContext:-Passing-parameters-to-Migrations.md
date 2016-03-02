@@ -7,14 +7,15 @@ Run `migrate.exe ... --context MyArgument`.  This will set the application conte
 ## To set the ApplicationContext when running migration in code
 Set runner.ApplicationContext to an arbitrary C# object, such as a string: `runner.ApplicationContext = "MyArgument";`
 or when creating the RunnerContext:
-
-    var migrationContext = new FluentMigrator.Runner.Initialization.RunnerContext(announcer)
-    {
-        ApplicationContext = clientName
-    };
-
+```cs
+var migrationContext = new FluentMigrator.Runner.Initialization.RunnerContext(announcer)
+{
+    ApplicationContext = clientName
+};
+```
 ## To use the ApplicationContext
 Inside your migration, you can access the context via `this.ApplicationContext`.  So for instance:
-
-    if ((string)this.ApplicationContext == "MyArgument")
-        this.Delete.Column("BadColumn").FromTable("MyTable");
+```cs
+if ((string)this.ApplicationContext == "MyArgument")
+    this.Delete.Column("BadColumn").FromTable("MyTable");
+```
