@@ -62,6 +62,12 @@ public class TestCreateAndDropTableMigration: Migration
 	}
 }
 ```
+Note that if you use SQL Server identity columns and want to easily insert data in a migration you can apply the extension method WithIdentityInsert:
 
+```c#
+Insert.IntoTable("People").WithIdentityInsert()
+    .Row(new Person { Name = "Bob" });
+    .Row(new Person { Name = "Sue" });
+```
 
 Diving further into FM, we look at the [[Fluent Interface]] to make more useful migrations.
