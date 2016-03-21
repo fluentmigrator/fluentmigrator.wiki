@@ -62,7 +62,7 @@ public class TestCreateAndDropTableMigration: Migration
 	}
 }
 ```
-Note that if you use SQL Server identity columns and want to easily insert data in a migration you can apply the extension method WithIdentityInsert:
+Note that if you use SQL Server identity columns and want to easily insert data in a migration you can apply the extension method `FluentMigrator.Runner.Extensions.WithIdentityInsert()`:
 
 ```c#
 Insert.IntoTable("People").WithIdentityInsert()
