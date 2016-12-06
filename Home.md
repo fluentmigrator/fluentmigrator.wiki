@@ -43,10 +43,9 @@ The command line exe and the NAnt and MSBuild dlls are located in the nuget pack
 
 ## Current Release
 
-* [Release Notes](https://github.com/schambers/fluentmigrator/wiki/Release-Notes)
+* [Release Notes](https://github.com/schambers/fluentmigrator/releases)
 
-For the current [release 1.4.0](https://github.com/schambers/fluentmigrator/issues?q=milestone%3A1.4.0) these are the [[Supported Databases]].
-
+For the current (https://github.com/schambers/fluentmigrator/releases/latest) these are the [[Supported Databases]].
 
 ## More Information on FluentMigrator
 
