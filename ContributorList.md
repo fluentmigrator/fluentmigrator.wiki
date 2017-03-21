@@ -46,7 +46,7 @@ A list of all of the 65+ contributors to FluentMigrator. Their pull requests are
 * [Ang3lFir3](https://github.com/Ang3lFir3) (Eric Ridgeway)
 * [kieranmaine](https://github.com/kieranmaine) (Kieran)
 * [WalkerCodeRanger](https://github.com/WalkerCodeRanger) (Jeff Walker "Code Ranger")
-* [hazzik](https://github.com/hazzik) (Alexander I. Zaytsev)
+* [hazzik](https://github.com/hazzik) (Alexander Zaytsev)
 * [garchibald](https://github.com/garchibald) (Grant Archibald)
 * [SetekhZ](https://github.com/SetekhZ)
 * [spaccabit](https://github.com/spaccabit) (Giuseppe Lippolis)
