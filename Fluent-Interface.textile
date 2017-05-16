@@ -78,6 +78,7 @@ Allows you to rename a column or table.
 
 ```cs
 Rename.Table("Users").To("UsersNew");
+Rename.Column("LastName").OnTable("Users").To("Surname");
 ```
 
 h3. Data Expressions
