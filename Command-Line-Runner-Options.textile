@@ -60,8 +60,7 @@ h3. <notextile>--connectionStringConfigPath, --configPath=VALUE</notextile>
 
 The path of the config file where the connection string named by is found. This parameter is used together with the @--connectionString@ parameter, the @--connectionString@ parameter specifies the name of the connection string in the config file. If the config file looks like this:
 
-<pre>
-<code>
+``` xml
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
   <connectionStrings>
@@ -69,8 +68,7 @@ The path of the config file where the connection string named by is found. This 
     <add name="SRVConnectionString" connectionString="server=SQLEXPRESS;uid=test;pwd=test;database=FluentMigrator"/>
   </connectionStrings>
 </configuration>
-</code>
-</pre>
+```
 
 Then the @--connectionString@ parameter should be set to SRVConnectionString.
 
