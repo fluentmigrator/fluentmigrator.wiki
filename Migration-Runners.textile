@@ -10,6 +10,13 @@ Migrate.exe /connection "Data Source=db\db.sqlite;Version=3;" /db sqlite /target
 </code>
 </pre>
 
+h2. FluentMigrator Wizard
+
+See "GUI FluentMigrator Wizard":http://github.com/dzfweb/fluentmigratorwizard for more info.
+
+!https://github.com/dzfweb/fluentmigratorwizard/blob/master/print/fluent_migrator_2.png(print&#45;2)! 
+
+
 h2. NAnt Runner
 
 See [[Nant Runner Options]] for a complete list of options.
