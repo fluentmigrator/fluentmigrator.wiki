@@ -1,9 +1,4 @@
-The Runner can be called in two ways: 
-* Using the "GUI FluentMigrator Wizard":http://github.com/dzfweb/fluentmigratorwizard 
-* Using the CLI
-
-By choosing the CLI, the first three parameters are required if running a migration. 
-A lot of the parameters have more than one switch for the same parameter. If a parameter has an = sign after it, then it expects some text value to be set, otherwise it is just a boolean switch e.g. the preview parameter. When writing the command, the = sign is optional (e.g. @--task=migrate@ or @--task migrate@). Single dashes or double dashes is also optional e.g. @-task@ or @--task@.
+Migrate.exe can be called with the following parameters. The first three parameters are required if running a migration. A lot of the parameters have more than one switch for the same parameter. If a parameter has an = sign after it, then it expects some text value to be set, otherwise it is just a boolean switch e.g. the preview parameter. When writing the command, the = sign is optional (e.g. @--task=migrate@ or @--task migrate@). Single dashes or double dashes is also optional e.g. @-task@ or @--task@.
 
 Examples:
 
