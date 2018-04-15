@@ -142,6 +142,14 @@ h3. <notextile>--transaction-per-session, --tps (optional)</notextile>
 
 The default transaction is one transaction per migration so the default for this switch is false. Run migrations in one transaction per session (task) instead. This is a boolean switch so it does not take a value.
 
+h3. <notextile>--stopOnError</notextile>
+
+Pauses migration execution until the user input if any error occured. Default is false.
+
+h3. <notextile>--allow-breaking-changes</notextile>
+
+Allows execution of migrations marked as breaking changes. Default is false.
+
 h3. <notextile>--help, -h, -?</notextile>
 
 Displays help menu.
@@ -150,3 +158,4 @@ h3. <notextile>--providerswitches=VALUE</notextile>
 
 Specify provider specific options for instance
 - (Oracle) QUOTEDIDENTIFIERS=TRUE, which will quote identifiers always
+- (Firebird) Force Quote=true, which will quote identifiers always
