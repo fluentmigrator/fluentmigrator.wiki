@@ -1,5 +1,8 @@
 A list of all of the 65+ contributors to FluentMigrator. Their pull requests are what keeps FluentMigrator alive and growing!
 
+* [jcberleur](https://github.com/jcberleur) (JC Berleur)
+* [izevka](https://github.com/izevka) (Igor Zevaka)
+* [vgrigoriu](https://github.com/vgrigoriu) (Victor Grigoriu)
 * [nkohari](https://github.com/nkohari) (Nate Kohari - did the [initial commit](https://github.com/schambers/fluentmigrator/commit/9acd6093fb5481862ed1c0c1fc507dea41ecfa6d))
 * [eloekset](https://github.com/eloekset) (Eivind Gussiås Løkseth)
 * [RobPethick](https://github.com/RobPethick) (Robert Pethick)
