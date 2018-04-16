@@ -16,7 +16,6 @@
 * [[Sql Server Specific Extensions]]
 * [[Raw Sql Helper for inserting data]]
 * [[Auto Reversing Migrations]]
-* [[Resharper File Template]]
 * [[Transaction Modes for the Migration Runner]]
 
 ***
