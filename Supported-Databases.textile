@@ -1,19 +1,19 @@
 Currently supported databases:
 
-* SqlServer2016
-* SqlServer2014
-* SqlServer2012
-* SqlServer2008
-* SqlServer2005
-* SqlServer2000
-* SqlServerCe
+* SQL Server 2016
+* SQL Server 2014
+* SQL Server 2012
+* SQL Server 2008
+* SQL Server 2005
+* SQL Server 2000
+* SQL Server Compact Edition
 * Postgres
-* MySql4
-* MySql5
-* Oracle
-* Jet
-* Sqlite
+* MySQL 4
+* MySQL 5
+* Oracle 11g
+* Microsoft Jet
+* SQLite
 * Firebird
-* Redshift
-* Hana
-* DB2
+* Amazon Redshift
+* SAP Hana
+* IBM DB2
