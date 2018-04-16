@@ -1,15 +1,14 @@
 ## Install from Nuget
-To get the .NET 4.0 x86 (32-bit) version of the Runner:
-```
-Install-Package FluentMigrator
-```
-or
-```
-Install-Package FluentMigrator.Tools
-```
-for the x86, x64 and .NET 3.5, 4.0 versions of the Runner.
 
-The command line exe and the NAnt and MSBuild dlls are located in the nuget package. For example, for the FluentMigrator.Tools package, the Migrate.exe is located in the _.\packages\FluentMigrator.Tools.1.0.6.0\tools\AnyCPU\40_ directory.
+The project is split into multiple packages:
+
+Package | Description
+--------|-------------
+FluentMigrator | The base assembly needed to create migrations
+FluentMigrator.Runner | The runner classes required for in-process execution of migrations
+FluentMigrator.Console | The .NET 4.0/4.5/.NET Core 2.0 executable for out-of-process execution of migrations
+FluentMigrator.MSBuild | The .NET 4.0/4.5/.NET Standard 2.0 task for MSBuild
+FluentMigrator.DotNet.Cli | The .NET Core 2.0 executable that integrates into the .NET Core CLI tooling (`dotnet` command)
 
 ## Getting Started
 
@@ -35,11 +34,6 @@ The command line exe and the NAnt and MSBuild dlls are located in the nuget pack
 * [[Filter migrations run based on Tags]]
 * [[Enforce migration version numbering rules]]
 * [[Create custom metadata for the VersionInfo table]]
-
-## Contrib
-
-* [SchemaDump](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.SchemaDump) and here is a [sample](https://gist.github.com/rebootd/924680#file-sqlschemadumpwriter) using SchemaDump to write migrations. 
-* [T4 Template](https://github.com/schambers/fluentmigrator/tree/master/src/FluentMigrator.T4) for creating FM initial schemas. [[Guide to FluentMigrator.T4]]
 
 ## Current Release
 
