@@ -1,14 +1,19 @@
 Currently supported databases:
 
-* MySql
-* Oracle 11g
-* Sqlite
-* Sql Server 2000
-* Sql Server 2005
-* Sql Server 2008
-* Sql Server 2012
-* Sql Server 2014
-* PostgreSQL
-* Firebird
+* SqlServer2016
+* SqlServer2014
+* SqlServer2012
+* SqlServer2008
+* SqlServer2005
+* SqlServer2000
 * SqlServerCe
+* Postgres
+* MySql4
+* MySql5
+* Oracle
+* Jet
+* Sqlite
+* Firebird
+* Redshift
+* Hana
 * DB2
