@@ -137,14 +137,25 @@ Alter.Table("Bar")
 h3. IfDatabase Expression
 
 Allows for conditional expressions depending on database type. The current database types supported are: 
-* SqlServer (this includes Sql Server 2005 and Sql Server 2008)
+* SqlServer (this includes all flavors of SQL Server including SQL Server CE)
+* SqlServer2016
+* SqlServer2014
+* SqlServer2012
+* SqlServer2008
+* SqlServer2005
 * SqlServer2000
 * SqlServerCe
 * Postgres
-* MySql
+* MySql (includes MySql4 and MySql5)
+* MySql4
+* MySql5
 * Oracle
 * Jet
 * Sqlite
+* Firebird
+* Redshift
+* Hana
+* DB2
 
 Multiple database types (as specified above) can be passed into the IfDatabase Expression (See [[Dealing-with-Multiple-Database-Types]] for more details).
 
