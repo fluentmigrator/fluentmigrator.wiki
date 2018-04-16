@@ -37,12 +37,22 @@ public class CreateViewsMigration : Migration
 }
 ```
 The current database types supported are: 
-* SqlServer (this includes Sql Server 2005 and Sql Server 2008)
+
+* SqlServer2016
+* SqlServer2014
+* SqlServer2012
+* SqlServer2008
+* SqlServer2005
 * SqlServer2000
 * SqlServerCe
 * Postgres
-* MySql
+* MySql (includes MySql4 and MySql5)
+* MySql4
+* MySql5
 * Oracle
 * Jet
 * Sqlite
-* SAP HANA
+* Firebird
+* Redshift
+* Hana
+* DB2
