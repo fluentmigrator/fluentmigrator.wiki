@@ -14,8 +14,14 @@ In the package manager console, type:
 
     PM> Install-Package FluentMigrator
 
-Also if you would want to run migrations from the **command prompt, nant or msbuild** you need the Tools package:
+If you want to execute the migrations from inside your app, type:
 
-    PM> Install-Package FluentMigrator.Tools
+    PM> Install-Package FluentMigrator.Runner
+
+Also if you would want to run migrations from the **command prompt, msbuild, or the `dotnet` CLI tool** you need one of the following packages:
+
+    PM> Install-Package FluentMigrator.Console
+    PM> Install-Package FluentMigrator.MSBuild
+    PM> Install-Package FluentMigrator.DotNet.Cli
 
 Now you are ready to create your first [[Migration]]
