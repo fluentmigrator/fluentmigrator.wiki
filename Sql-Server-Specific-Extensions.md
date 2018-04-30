@@ -1,10 +1,10 @@
 FluentMigrator supports some extra functions that are specific to Sql Server only. 
 
-## Adding the FluentMigrator.Runner assembly as a reference
+## Adding the FluentMigrator.Extensions.SqlServer assembly as a reference
 
-These extension methods are not included in the core dll so to get access them you have to include FluentMigrator.Runner.dll as a reference in your migrations project. If you have downloaded the FluentMigrator.Tools Nuget package that contains all the different configurations of FluentMigrator then you have to locate the correct dll (an example would be if you have a .NET 4.0 project on the x64 platform then the dll is located in the packages\FluentMigrator.Tools.1.0.3.0\tools\AnyCPU\40 folder). And the final step is to add the following using to your migration class:
+These extension methods are not included in the core dll so to get access them you have to include FluentMigrator.Extensions.SqlServer.dll as a reference in your migrations project. If you have downloaded the FluentMigrator.Tools Nuget package that contains all the different configurations of FluentMigrator then you have to locate the correct dll (an example would be if you have a .NET 4.0 project on the x64 platform then the dll is located in the packages\FluentMigrator.Tools.1.0.3.0\tools\AnyCPU\40 folder). And the final step is to add the following using to your migration class:
 ```cs
-using FluentMigrator.Runner.Extensions;
+using FluentMigrator.SqlServer;
 ```
 ## Constraint Clustering (Clustered or NonClustered)
 
