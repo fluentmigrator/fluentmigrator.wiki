@@ -1,3 +1,7 @@
+# Only for versions older than 3.0!
+
+This wiki will be replaced by an official [GitHub page](https://fluentmigrator.github.io).
+
 ## Install from Nuget
 
 The project is split into multiple packages:
