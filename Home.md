@@ -24,7 +24,6 @@ FluentMigrator.DotNet.Cli | The .NET Core 2.0 executable that integrates into th
 * [[Sql Server Specific Extensions]]
 * [[Raw Sql Helper for inserting data]]
 * For some migrations you do not need to provide a down action. See [[Auto Reversing Migrations]] for more.
-* If you are a Resharper user then checkout the [[Resharper File Template]]
 * [[Transaction Modes for the Migration Runner]]
 
 ## Advanced Features and Techniques of FluentMigrator
