@@ -1,6 +1,8 @@
-# Only for versions older than 3.0!
+# Use GitHub pages for 3.0+
 
-This wiki will be replaced by an official [GitHub page](https://fluentmigrator.github.io).
+Our official documentation is now on [fluentmigrator.github.io](https://fluentmigrator.github.io).
+
+# Old documentation!
 
 ## Install from Nuget
 
